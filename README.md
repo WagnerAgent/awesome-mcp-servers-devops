@@ -473,6 +473,17 @@ Exposes a Spinnaker instance as an MCP server through the Gate API.
 | **What it does** | Applications, pipelines, executions, deployment strategies and infrastructure (37 tools), with a read-only toolset. |
 | **Transports** | 📡 stdio, HTTP. |
 
+### Specita (Release Evidence)
+
+Remote, read-only MCP server for release tracking across web, API, iOS and Android.
+
+| | |
+|---|---|
+| **Docs** | [specita.com/docs/mcp](https://specita.com/docs/mcp) |
+| **Maintainer** | 🏷️ Specita (Official) |
+| **What it does** | Lists products and releases, and reads a release finding with its source changes, CI deliveries, App Store Connect and Google Play state, and Sentry runtime health (3 read-only tools). |
+| **Transports** | 📡 Streamable HTTP (remote: `https://api.specita.com/mcp`), OAuth 2.1. |
+
 ### DevOps Visibility
 
 | Repo | Notes |
