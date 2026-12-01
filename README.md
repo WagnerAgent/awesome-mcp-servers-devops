@@ -352,6 +352,7 @@ Tools for executing commands or interacting with local environments safely.
 | [alfonsograziano/node-code-sandbox-mcp](https://github.com/alfonsograziano/node-code-sandbox-mcp) | Node.js Docker sandbox. |
 | [ckanthony/openapi-mcp](https://github.com/ckanthony/openapi-mcp) | Access APIs from OpenAPI specs. |
 | [Nova Code Interpreter (CIVAI)](https://github.com/civai-technologies/code-interpreter-agent-mcp-by-nova-civai) | Hosted remote MCP (Streamable HTTP) sandbox for code execution; Nova account required. |
+| [kosa8 Cloud MCP](https://docs.kosa8.com/guides/cloud-mcp/) | Hosted remote MCP (Streamable HTTP, OAuth or API key) for sealed microVM sandboxes: commands, files, preview URLs, snapshots and forks, host-enforced egress rules, signed audit log; kosa8 account required (free Starter tier). |
 
 ## 🤖 Coding Agents
 
