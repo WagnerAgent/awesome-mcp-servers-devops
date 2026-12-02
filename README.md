@@ -694,6 +694,17 @@ Vulnerability scanning directly from your AI assistant.
 | **What it does** | 🔍 Static analysis, OWASP scanning, custom rule execution. |
 | **Remote** | 🌐 `https://mcp.semgrep.ai` (no auth required). |
 
+### Soloknuckle
+
+Local MCP server/CLI for AI-assisted development hygiene (secrets, destructive-command interception, quality/test gates, flaky-test detection).
+
+| | |
+|---|---|
+| **Repo** | [z99wE/soloknuckle](https://github.com/z99wE/soloknuckle) |
+| **Maintainer** | 👥 z99wE (Community) |
+| **What it does** | 🔍 Secret scanning, destructive-command blocking, quality/test gates, flaky-test detection. |
+| **Runtime** | 📇 Node.js 20+ / local MCP stdio (`npx -y -p soloknuckle soloknuckle-mcp`). |
+
 ### Palisade
 
 Email-authentication security and remediation for domains.
