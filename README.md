@@ -352,7 +352,6 @@ Tools for executing commands or interacting with local environments safely.
 | [alfonsograziano/node-code-sandbox-mcp](https://github.com/alfonsograziano/node-code-sandbox-mcp) | Node.js Docker sandbox. |
 | [ckanthony/openapi-mcp](https://github.com/ckanthony/openapi-mcp) | Access APIs from OpenAPI specs. |
 | [Nova Code Interpreter (CIVAI)](https://github.com/civai-technologies/code-interpreter-agent-mcp-by-nova-civai) | Hosted remote MCP (Streamable HTTP) sandbox for code execution; Nova account required. |
-| [Sandscale MCP](https://mcp.sandscale.dev/mcp) | Hosted remote MCP. Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory. |
 
 ## 🤖 Coding Agents
 
@@ -581,6 +580,7 @@ Database protection and managed database operations for DevOps teams through loc
 | [mrhy7176/cloudgpu-mcp](https://github.com/mrhy7176/cloudgpu-mcp) | CloudGPU (official). Lets an AI agent rent a GPU by the minute, run commands and background jobs, download results and destroy the instance. The same API key works with CloudGPU's OpenAI-compatible model API. Local stdio: `npx -y cloudgpu-mcp`. |
 | [bright8192/esxi-mcp-server](https://github.com/bright8192/esxi-mcp-server) | VMware ESXi/vCenter management. |
 | [thunderboltsid/mcp-nutanix](https://github.com/thunderboltsid/mcp-nutanix) | Nutanix Prism Central integration. |
+| [Sandscale MCP](https://mcp.sandscale.dev/mcp) | Official hosted remote MCP. Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory. Remote endpoint: `https://mcp.sandscale.dev/mcp`. |
 | [Shipvela](https://github.com/stefanautomateed/shipvela-codex) | Hosted OAuth MCP for creating website projects, deploying supported GitHub repositories, and inspecting deployment status and build logs. Remote endpoint: `https://shipvela.com/mcp`. |
 | [azmartone67/dchub-mcp-server](https://github.com/azmartone67/dchub-mcp-server) | DC Hub — live data-center, power, grid, fiber and deal data for agents and site selection (DCPI across 300+ markets). Remote MCP: `https://dchub.cloud/mcp` (94 tools). |
 | [deed.page](https://deed.page/docs) | Static hosting for agents: publish an HTML file or static folder (docs, reports, previews) to a permanent public URL and update it in place with an owner token. No account on the free plan; REST API, [skill](https://github.com/f-o-x11/deed-page-skill). Remote MCP: `https://deed.page/mcp` (24 tools). |
