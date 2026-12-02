@@ -352,7 +352,7 @@ Tools for executing commands or interacting with local environments safely.
 | [alfonsograziano/node-code-sandbox-mcp](https://github.com/alfonsograziano/node-code-sandbox-mcp) | Node.js Docker sandbox. |
 | [ckanthony/openapi-mcp](https://github.com/ckanthony/openapi-mcp) | Access APIs from OpenAPI specs. |
 | [Nova Code Interpreter (CIVAI)](https://github.com/civai-technologies/code-interpreter-agent-mcp-by-nova-civai) | Hosted remote MCP (Streamable HTTP) sandbox for code execution; Nova account required. |
-| [Sandscale MCP](https://sandscale.dev/sandboxes/mcp) | Hosted remote MCP (Streamable HTTP, OAuth 2.1) that runs commands in a Firecracker microVM sandbox per task, with an audit log; Sandscale account required (free plan). |
+| [Sandscale MCP](https://mcp.sandscale.dev/mcp) | Hosted remote MCP. Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory. |
 
 ## 🤖 Coding Agents
 
