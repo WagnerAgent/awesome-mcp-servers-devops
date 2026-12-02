@@ -747,6 +747,8 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 | [Safeguard](https://safeguard.sh/mcp) | Hosted remote MCP server (OAuth) for software supply chain security: look up projects, SBOMs, findings and vulnerabilities with EPSS and KEV; remote endpoint `https://mcp.safeguard.sh/mcp`. |
 | [Agency Check](https://github.com/CyberStrategy1/agency-check) | Hosted remote MCP (OAuth/Google) that gives a second look before an AI agent buys, sends, books, shares, signs up, or connects an app. Remote endpoint `https://agency-check.app/mcp`; site https://agency-check.app. |
 | [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) | Open-source static scanner for OpenClaw/ClawHub skills (prompt injection, credential reads, remote-exec installs, persistence) plus MCP mode (`npx ironheights` / `ironheights mcp`); early-stage, rule-based. |
+| [theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp) | Live CISA Known Exploited Vulnerabilities (KEV) catalog and NIST NVD CVE 2.0 API across 5 read-only tools with a free keyless hosted endpoint (`https://cisa-kev-nvd-cve-vulnerability-mcp.lipmichal.workers.dev/mcp`). Published on the Official MCP Registry. |
+| [theluckystrike/mcpstamp-check](https://github.com/theluckystrike/mcpstamp-check) | Open-source readiness and security-metadata auditor for remote MCP servers checking streamable-HTTP negotiation, tool annotations, CORS, and client compatibility ([web checker](https://www.mcpstamp.com/check/)). |
 
 ## 📝 Collaboration
 
