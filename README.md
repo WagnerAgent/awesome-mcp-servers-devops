@@ -673,6 +673,18 @@ Inspect production AI traces and compare evaluation results during agent release
 
 ## 🔒 Security
 
+### OLEG Verification & Security Audit (`x402.fored.id`)
+
+Automated DNS/TLS, HTTP security headers, CSP/CORS, webhook, JWT, supply-chain, and on-chain audit tools over Remote Streamable HTTP MCP & x402 Base USDC.
+
+| | |
+|---|---|
+| **Repo** | [foredstudio/oleg-x402-tools](https://github.com/foredstudio/oleg-x402-tools) |
+| **Manifest** | [x402 v2 Discovery](https://x402.fored.id/.well-known/x402) |
+| **Maintainer** | 🏷️ FORED Studio (Community) |
+| **What it does** | 🔍 DNS/TLS, X.509, HTTP headers, CSP/CORS, webhook, JWT, OpenAPI, npm/PyPI/GitHub PR security & EVM/Solana audits. |
+| **Remote** | 🌐 `https://x402.fored.id/mcp` (Streamable HTTP, pay-per-call Base USDC via x402 + free samples). |
+
 ### Snyk
 
 Vulnerability scanning directly from your AI assistant.
