@@ -673,6 +673,15 @@ Inspect production AI traces and compare evaluation results during agent release
 
 ## 🔒 Security
 
+### OLEG x402 Security & DevSecOps
+Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) with 250+ live DevSecOps, DNS/TLS, HTTP headers, Dockerfile CIS, K8s/Terraform, OpenAPI, and OSV CVE audits.
+
+| | |
+|---|---|
+| **Endpoint** | [x402.fored.id](https://x402.fored.id) (`https://x402.fored.id/mcp`) |
+| **Maintainer** | 👥 Community (`foredstudio`) |
+| **What it does** | Live DNS/TLS, HTTP headers, CSP/CORS, Dockerfile, K8s, OpenAPI, and supply-chain security audits via x402 Base USDC. |
+
 ### Snyk
 
 Vulnerability scanning directly from your AI assistant.
