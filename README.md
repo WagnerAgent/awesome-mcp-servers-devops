@@ -722,6 +722,7 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 
 | Repo | Notes |
 |------|-------|
+| [Dexmond-Technologies/dexmond-sdk](https://github.com/Dexmond-Technologies/dexmond-sdk/tree/main/packages/mcp-server) | Official zero-dependency EU-hosted security & DevSecOps MCP server (`@dexmond/mcp-server`, 34 tools: DLP, OWASP LLM01 Prompt Guard, MCP audit, 17-CWE review, PostgreSQL/Supabase RLS, malware/APK inspection, GDPR/AI Act, Sentinel firewall compiler). |
 | [zyx77550/sparda](https://github.com/zyx77550/sparda) | Proof-Carrying Code and deterministic security gate for AI agents. |
 | [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | Ghidra reverse engineering. |
 | [13bm/GhidraMCP](https://github.com/13bm/GhidraMCP) | Ghidra analysis tools. |
