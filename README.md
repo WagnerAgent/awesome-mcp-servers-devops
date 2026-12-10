@@ -671,6 +671,15 @@ Inspect production AI traces and compare evaluation results during agent release
 | **Endpoint** | `https://noveum.ai/api/mcp` (Streamable HTTP) |
 | **Requires** | Noveum account with OAuth or a Bearer API key; free and paid plans |
 
+### traceroot
+
+| | |
+|---|---|
+| **Repo** | [traceroot-ai/traceroot](https://github.com/traceroot-ai/traceroot) |
+| **Maintainer** | 🏷️ traceroot (Official) |
+| **What it does** | 🔍 Read-only access to AI agent traces, sessions, findings, detectors, alerts, dashboards, datasets and evaluation runs, plus read-only SQL. |
+| **Note** | 📦 Hosted at `https://mcp.traceroot.ai/mcp` (Streamable HTTP, OAuth) or self-hosted with Docker. [Docs](https://traceroot.ai/docs/mcp/get-started). |
+
 ## 🔒 Security
 
 ### Snyk
