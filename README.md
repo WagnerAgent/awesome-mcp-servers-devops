@@ -399,6 +399,7 @@ Tools for executing commands or interacting with local environments safely.
 | [Find MCP](https://github.com/agentage/find-mcp) | Search 17,000+ MCP servers from the official MCP registry, remote (Streamable HTTP, catalog.agentage.io/mcp) or stdio (npx @agentage/find-mcp), no auth needed for search. |
 | [Omega-JS-Stack/omega](https://github.com/Omega-JS-Stack/omega/tree/main/packages/mcp-router) | Omega MCP Router: local stdio router for many MCP servers, with cached tool schemas and upstreams started only on first use. |
 | [Speakeasy control plane](https://github.com/speakeasy-api/gram) | Governed MCP gateway with identity-based tool permissions, per-action security policies, and audit logs. |
+| [Zaru](https://myzaru.com/guides/one-endpoint-for-every-tool) | Official hosted MCP gateway from 100monkeys.ai: one endpoint, `https://mcp.myzaru.com/mcp/v1` (Streamable HTTP, OAuth or Bearer API key), for Claude Code, Cursor, VS Code and other clients. Connect GitHub and Carbon Forge once; a profile limits which tools each key or client reaches, and GitHub pushes and merges wait for approval in Zaru Web by default. Gateway server is open source ([aegis-mcp-tools](https://github.com/100monkeys-ai/aegis-mcp-tools), AGPL-3.0); free plan. |
 
 
 ## 🚀 CI/CD
