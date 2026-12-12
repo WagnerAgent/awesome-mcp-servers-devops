@@ -747,6 +747,7 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 | [Safeguard](https://safeguard.sh/mcp) | Hosted remote MCP server (OAuth) for software supply chain security: look up projects, SBOMs, findings and vulnerabilities with EPSS and KEV; remote endpoint `https://mcp.safeguard.sh/mcp`. |
 | [Agency Check](https://github.com/CyberStrategy1/agency-check) | Hosted remote MCP (OAuth/Google) that gives a second look before an AI agent buys, sends, books, shares, signs up, or connects an app. Remote endpoint `https://agency-check.app/mcp`; site https://agency-check.app. |
 | [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) | Open-source static scanner for OpenClaw/ClawHub skills (prompt injection, credential reads, remote-exec installs, persistence) plus MCP mode (`npx ironheights` / `ironheights mcp`); early-stage, rule-based. |
+| [HailBytes/security-mcp](https://github.com/HailBytes/security-mcp) | Remote MCP server with 21 read-only security tools: CVSS scoring, CVE lookup with CISA KEV and EPSS, SBOM scan and diff, security header and CSP grading, SPF/DKIM/DMARC and MCP config scanning. Endpoint `https://hailbytes-security-mcp.hailbytes.workers.dev/mcp` (Streamable HTTP) with your own RapidAPI key (free plans); also runs locally over stdio. |
 
 ## 📝 Collaboration
 
