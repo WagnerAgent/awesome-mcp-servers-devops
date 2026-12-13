@@ -671,6 +671,19 @@ Inspect production AI traces and compare evaluation results during agent release
 | **Endpoint** | `https://noveum.ai/api/mcp` (Streamable HTTP) |
 | **Requires** | Noveum account with OAuth or a Bearer API key; free and paid plans |
 
+### ZeroLog Infrastructure Reference
+
+Read-only reference MCP for decoding SNMP OIDs/MIBs, vendor error codes, and hardware events during monitoring alert triage.
+
+| | |
+|---|---|
+| **Docs** | [ZeroLog Infrastructure Reference API & MCP](https://infrastructure-reference.zerolog.ch/api-docs) |
+| **Maintainer** | 🏷️ ZeroLog (Official) |
+| **Status** | Actively maintained (`v1.5.0`, public read-only service) |
+| **What it does** | Five read-only tools (`lookup_oid`, `search_mib`, `lookup_error_code`, `search_hardware_event`, `batch_lookup`) to resolve SNMP OIDs/MIBs and decode vendor hardware/system error codes during incident response. |
+| **Endpoint** | `https://infrastructure-reference.zerolog.ch/mcp` (Streamable HTTP) |
+| **Requires** | Free, no account or API key required |
+
 ## 🔒 Security
 
 ### Snyk
