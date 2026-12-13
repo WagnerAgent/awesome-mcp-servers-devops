@@ -432,6 +432,18 @@ GitOps deployment management via AI.
 | **Maintainer** | 👥 Community |
 | **What it does** | Workflow runs, logs, and pipeline management. |
 
+### Agent CI
+
+CI gates for AI agents in GitHub Actions: compare agent eval runs, audit token cost and retry storms, score RAG retrieval quality, and lint MCP manifests.
+
+| | |
+|---|---|
+| **Repo** | [rxlee123/agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server) |
+| **Maintainer** | 👥 Community |
+| **Install** | `pipx install git+https://github.com/rxlee123/agent-ci-mcp-server@v1.0.0` |
+| **What it does** | Agent eval regression diffs (pass rate, cost, p95 latency), LLM token/cost and retry-storm audits from JSONL usage logs, RAG Recall@k / MRR@k scoring, and MCP `tools/list` contract linting. |
+| **Transports** | 📡 stdio |
+
 ### Latchkey
 
 Self-healing GitHub Actions runners with an official remote MCP server for coding agents.
