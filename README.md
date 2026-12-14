@@ -620,6 +620,7 @@ Several community implementations available.
 | [etruong42/prometheus-mcp](https://github.com/etruong42/prometheus-mcp) | 🐍 Python | Community implementation. |
 | [loginmqv/mcp-server-prometheus](https://github.com/loginmqv/mcp-server-prometheus) | 📇 Node.js | Prometheus MCP server. |
 | [CaesarYangs/prometheus_mcp_server](https://github.com/CaesarYangs/prometheus_mcp_server) | 🐍 Python | Prometheus MCP server. |
+| [aniketatgithub/prom-mcp](https://github.com/aniketatgithub/prom-mcp) | 🏎️ Go | PromQL queries, firing-alert explanations joined with the rule definition, series discovery. Single binary, stdio, on the official MCP Registry. |
 
 AWS also provides a [Prometheus MCP Server](https://awslabs.github.io/mcp/servers/prometheus-mcp-server) for Amazon Managed Prometheus with SigV4 auth.
 
