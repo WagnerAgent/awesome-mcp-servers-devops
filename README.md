@@ -718,6 +718,18 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 | **What it does** | 🔍 Malware, known-vulnerability (OSV, GitHub advisories, NVD with CISA KEV and EPSS), typosquat, maintainer-takeover and install-script checks; audits package.json, lockfiles, SBOMs, GitHub repos and PR dependency diffs; CI-ready PASS/WARN/FAIL gate. |
 | **Remote** | 🌐 `https://npmscan.com/api/mcp` (Streamable HTTP, no auth required, read-only). |
 
+### ShipReady Metrics
+
+Security readiness scans of public GitHub repositories from an AI assistant.
+
+| | |
+|---|---|
+| **Repo** | [persooninc/shipreadymetrics-mcp](https://github.com/persooninc/shipreadymetrics-mcp) |
+| **Docs** | [ShipReady Metrics MCP Docs](https://shipreadymetrics.com/mcp-docs) |
+| **Maintainer** | 🏷️ Persoon.ai Inc (Official) |
+| **What it does** | 🔍 Scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. |
+| **Remote** | 🌐 `https://shipreadymetrics.com/mcp` (Streamable HTTP, no auth required, read-only, public repositories only). |
+
 ### Community Security Servers
 
 | Repo | Notes |
