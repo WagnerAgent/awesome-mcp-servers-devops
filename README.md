@@ -718,6 +718,18 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 | **What it does** | 🔍 Malware, known-vulnerability (OSV, GitHub advisories, NVD with CISA KEV and EPSS), typosquat, maintainer-takeover and install-script checks; audits package.json, lockfiles, SBOMs, GitHub repos and PR dependency diffs; CI-ready PASS/WARN/FAIL gate. |
 | **Remote** | 🌐 `https://npmscan.com/api/mcp` (Streamable HTTP, no auth required, read-only). |
 
+### QuorumProof
+
+Deterministic zero-LLM verification for domain security posture, .NET vs SQL Server rounding drift, and AWS RDS Extended Support planning.
+
+| | |
+|---|---|
+| **Docs** | [QuorumProof MCP Docs](https://quorumproof.com/docs/) |
+| **Repo** | [Quorum-Proof/quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) |
+| **Maintainer** | 🏷️ QuorumProof (Official) |
+| **What it does** | 🛡️ Live domain DNS/DMARC/SPF/CAA/DNSSEC audits, C# vs SQL Server banker's rounding drift checks, and AWS RDS/SQL Extended Support calculators (Official MCP Registry `com.quorumproof/quorumproof-mcp`). |
+| **Remote** | 🌐 `https://quorumproof.com/mcp` (Streamable HTTP, no auth required, read-only). |
+
 ### Community Security Servers
 
 | Repo | Notes |
