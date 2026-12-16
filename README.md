@@ -461,6 +461,18 @@ Self-healing GitHub Actions runners with an official remote MCP server for codin
 | **What it does** | Give any LLM agent a real Android or iPhone as its body. 62 MCP tools: tap, swipe, screenshot, screen-tree reading, app launch, on-device inference (llama.cpp/MediaPipe/MLX). Docker+KVM emulator pools for Android device farms in CI/CD pipelines. |
 | **Transports** | 📡 stdio |
 
+### TestMu Embody (Real Devices, Simulators and Desktops)
+
+| | |
+|---|---|
+| **Repo** | [LambdaTest/embody](https://github.com/LambdaTest/embody) |
+| **Maintainer** | 🏷️ TestMu AI (Official) |
+| **Docs** | [Overview](https://www.testmuai.com/support/docs/embody-overview/) |
+| **Install** | `claude mcp add --transport http embody https://embody-mcp.lambdatest.com/mcp` |
+| **What it does** | Leases an agent a real iPhone or Android phone, Android emulator, iOS Simulator, macOS VM with Xcode or Linux desktop. The agent installs a build, reads the screen, taps and types, runs commands and reads device logs, then releases the machine, which is wiped. |
+| **Transports** | 📡 HTTP stream, hosted with OAuth; stdio via `npx -y @testmuai/embody mcp`. |
+| **Note** | Hosted service billed per minute in credits; a free plan is available. |
+
 ### Spinnaker
 
 Exposes a Spinnaker instance as an MCP server through the Gate API.
