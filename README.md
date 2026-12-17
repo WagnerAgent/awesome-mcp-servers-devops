@@ -671,6 +671,18 @@ Inspect production AI traces and compare evaluation results during agent release
 | **Endpoint** | `https://noveum.ai/api/mcp` (Streamable HTTP) |
 | **Requires** | Noveum account with OAuth or a Bearer API key; free and paid plans |
 
+### Agnost AI
+
+Ask about production AI agents: conversations, failures and evals.
+
+| | |
+|---|---|
+| **Docs** | [Agnost AI MCP](https://docs.agnost.ai/agnost-mcp-server) |
+| **Maintainer** | Agnost AI (Official) |
+| **What it does** | Query agent conversations, user intents, tool-call failures, patterns, alerts and eval experiments; create and test a live evaluator on recent logs |
+| **Endpoint** | `https://mcp.agnost.ai/mcp` (Streamable HTTP) |
+| **Requires** | Agnost AI account (OAuth 2.1 with dynamic client registration, sign in with Google); free and paid plans |
+
 ## 🔒 Security
 
 ### Snyk
