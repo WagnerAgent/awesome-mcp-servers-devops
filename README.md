@@ -312,6 +312,7 @@ Tools for executing commands or interacting with local environments safely.
 | [Harsh-2002/SSH-MCP](https://github.com/Harsh-2002/SSH-MCP) | Remote SSH/SFTP with 43 tools: Docker, monitoring, databases, file ops, VoIP diagnostics, jump host support. |
 | [AICommander-dev/aicommander](https://github.com/AICommander-dev/aicommander) | Remote-machine harness for AI agents — outbound-only shell, detached jobs, file transfer over MCP/HTTP on servers you own ([aicommander.dev](https://aicommander.dev)). Works **with** Cursor, Cline, Continue, Claude Code, Codex, ChatGPT, Aider, and more — not a replacement. |
 | [onlsol/relay.remotify.run](https://github.com/onlsol/relay.remotify.run) | Local stdio MCP for running shell commands on remote machines through an HTTP relay, with supervised per-command approval or unattended mode. Remote machines need only curl and bash; no SSH port or installed agent. |
+| [nks-hub/remote-cmd](https://github.com/nks-hub/remote-cmd) | Self-hosted relay with a built-in MCP server (Streamable HTTP, OAuth with PKCE) that runs PowerShell or bash, transfers files and takes screenshots on Windows, Linux and macOS machines behind NAT; machines poll the relay over outbound HTTP, so they need no open ports. |
 | [tumf/mcp-shell-server](https://github.com/tumf/mcp-shell-server) | Shell command execution server. |
 | [ferrislucas/iterm-mcp](https://github.com/ferrislucas/iterm-mcp) | iTerm integration for macOS. |
 | [OthmaneBlial/term_mcp_deepseek](https://github.com/OthmaneBlial/term_mcp_deepseek) | Terminal server for DeepSeek. |
@@ -644,6 +645,7 @@ AWS also provides a [Prometheus MCP Server](https://awslabs.github.io/mcp/server
 | [dynatrace-oss/dynatrace-mcp](https://github.com/dynatrace-oss/dynatrace-mcp) | Dynatrace monitoring integration. |
 | [fclairamb/solidping](https://github.com/fclairamb/solidping) | Self-hostable uptime monitor. Create, run and diagnose checks across 43 types, read incidents, manage status pages. Remote MCP (OAuth 2.1) + stdio. |
 | [last9/last9-mcp-server](https://github.com/last9/last9-mcp-server) | Last9 observability. |
+| [nks-hub/zabbix-mcp](https://github.com/nks-hub/zabbix-mcp) | Zabbix hosts, problems, triggers and metric history, with event acknowledge, suppress and close. Local stdio via `npx -y @nks-hub/zabbix-mcp`, tested on Zabbix 6.0 to 8.0. |
 | [Uptrack-App/uptrack-mcp](https://github.com/Uptrack-App/uptrack-mcp) | Uptime monitoring — 10 tools for monitor/incident management. Remote MCP (OAuth 2.0) + stdio. |
 | [CrakSEO MCP suite](https://github.com/CrakSEO/skills) | Hosted MCP tools and agent skills for technical site audits, Search Console/Bing data, URL indexing, rank tracking, backlinks and AI/search visibility monitoring. Skills connect clients to the appropriate remote endpoint; [setup docs](https://docs.crakseo.com/seo-mcp/connect). |
 
