@@ -150,6 +150,7 @@ Hosted secrets manager for development teams, built on OpenBao.
 | | |
 |---|---|
 | **Website** | [resyncsecrets.com](https://resyncsecrets.com) |
+| **Docs** | [Resync MCP server](https://resyncsecrets.com/mcp) |
 | **Maintainer** | 🏷️ Devino (Official) |
 | **What it does** | Lists projects, environments and key names, sets or deletes keys after a preview-and-confirm step, and reads values you name. |
 | **Remote endpoint** | 🌐 `https://app.resyncsecrets.com/api/mcp` (Streamable HTTP, OAuth sign-in, no API key to paste) |
