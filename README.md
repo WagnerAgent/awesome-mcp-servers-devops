@@ -747,6 +747,8 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 | [Safeguard](https://safeguard.sh/mcp) | Hosted remote MCP server (OAuth) for software supply chain security: look up projects, SBOMs, findings and vulnerabilities with EPSS and KEV; remote endpoint `https://mcp.safeguard.sh/mcp`. |
 | [Agency Check](https://github.com/CyberStrategy1/agency-check) | Hosted remote MCP (OAuth/Google) that gives a second look before an AI agent buys, sends, books, shares, signs up, or connects an app. Remote endpoint `https://agency-check.app/mcp`; site https://agency-check.app. |
 | [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) | Open-source static scanner for OpenClaw/ClawHub skills (prompt injection, credential reads, remote-exec installs, persistence) plus MCP mode (`npx ironheights` / `ironheights mcp`); early-stage, rule-based. |
+| [trustabl/agent-reliability-analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Deterministic local scanner for AI agent and MCP server code: finds reliability and security misconfigurations, then applies suggested fixes as targeted edits. MCP mode via `trustabl mcp`; Apache-2.0. |
+| [trustabl/agent-network-access-probe](https://github.com/trustabl/agent-network-access-probe) | Runs an agent tool in an isolated OpenShell sandbox, observes the network destinations it reaches, and drafts a least-privilege OpenShell `network_policies` allow list from that evidence; also available as an MCP server. Apache-2.0. |
 
 ## 📝 Collaboration
 
