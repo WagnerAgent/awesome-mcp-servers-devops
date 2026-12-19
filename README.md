@@ -372,7 +372,7 @@ Tools for executing commands or interacting with local environments safely.
 | [HendryAvila/Hoofy](https://github.com/HendryAvila/Hoofy) | Spec-driven dev companion with persistent memory, adaptive change pipeline, and Clarity Gate. 32 tools, single Go binary. |
 | [maxbaluev/accreted-intelligence](https://github.com/maxbaluev/accreted-intelligence) | Local-first Work Model MCP server for coding agents: scored memory plus outcome-credited actions through `acc_retrieve` and `acc_act`, with `acc.db` kept on the user's machine. |
 | [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Records a coding-agent session’s provider traffic — prompts, tool calls, responses — to a local trace and replays the run offline; exposes the trace library over MCP (`orca mcp`). |
-| [phnx-labs/rush-mcp](https://github.com/phnx-labs/rush-mcp) | Hosted MCP server that hands a task (fix a failing CI run, review a PR, write tests, investigate an incident) to an agent on Rush's cloud and returns a pull request with checks, a review, a report or files. OAuth sign-in, needs a Rush account. https://getrush.ai · https://api.phoenix.so/mcp |
+| [phnx-labs/rush-mcp](https://github.com/phnx-labs/rush-mcp) | Hosted MCP server that hands a task (fix a failing CI run, review a PR, write tests, investigate an incident) to an agent on Rush's cloud and returns a pull request with checks, a review, a report or files. OAuth sign-in, needs a Rush account. https://getrush.ai/?utm_source=wagneragent-mcp-devops · https://api.phoenix.so/mcp |
 
 
 ## 🔗 Aggregators
