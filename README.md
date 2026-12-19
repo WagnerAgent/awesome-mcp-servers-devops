@@ -143,6 +143,18 @@ Secrets management via MCP.
 | **What it does** | Mount management, KV operations, secrets access. |
 | **Status** | 🧪 Beta — ⚠️ secrets exposure requires trusted clients. |
 
+### Resync
+
+Hosted secrets manager for development teams, built on OpenBao.
+
+| | |
+|---|---|
+| **Website** | [resyncsecrets.com](https://resyncsecrets.com) |
+| **Maintainer** | 🏷️ Devino (Official) |
+| **What it does** | Lists projects, environments and key names, sets or deletes keys after a preview-and-confirm step, and reads values you name. |
+| **Remote endpoint** | 🌐 `https://app.resyncsecrets.com/api/mcp` (Streamable HTTP, OAuth sign-in, no API key to paste) |
+| **Note** | Reading values is off unless an org owner turns on "Allow AI assistants to read secret values". |
+
 ### Pulumi
 
 | | |
