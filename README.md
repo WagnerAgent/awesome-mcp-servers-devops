@@ -473,6 +473,19 @@ Exposes a Spinnaker instance as an MCP server through the Gate API.
 | **What it does** | Applications, pipelines, executions, deployment strategies and infrastructure (37 tools), with a read-only toolset. |
 | **Transports** | 📡 stdio, HTTP. |
 
+### LevelPDF MCP
+
+CI/CD compliance preflight, European EN 16931 e-invoicing validation, and ISO 20022 SEPA banking automation over local `stdio`, multi-arch Docker, or keyless Streamable HTTP.
+
+| | |
+|---|---|
+| **Repo** | [francis-lhj1994/levelpdf-mcp](https://github.com/francis-lhj1994/levelpdf-mcp) |
+| **Docs** | [LevelPDF OpenAPI & MCP Docs](https://levelpdf.com/api/v1/openapi.json) |
+| **Maintainer** | 👥 Community (MIT) |
+| **What it does** | 9 deterministic tools for CI/CD and agent pipelines: EN 16931 Schematron validation & auto-fix (XRechnung 3.0, Factur-X / ZUGFeRD PDF/A-3b, Peppol BIS 3.0), PDF-vs-XML IBAN-fraud auditing, DATEV EXTF & French FEC exports, SEPA `pain.001` batch generation, and `camt.053` bank statement reconciliation. |
+| **Transports** | 📡 Local `stdio` (`npx -y github:francis-lhj1994/levelpdf-mcp`), multi-arch container (`ghcr.io/francis-lhj1994/levelpdf-mcp:latest`), and zero-install Streamable HTTP (`https://levelpdf.com/mcp`, no API key required). |
+| **Related** | 📦 [einvoice-validator-action](https://github.com/francis-lhj1994/einvoice-validator-action) GitHub Action for automated CI compliance gates. |
+
 ### DevOps Visibility
 
 | Repo | Notes |
