@@ -372,6 +372,7 @@ Tools for executing commands or interacting with local environments safely.
 | [HendryAvila/Hoofy](https://github.com/HendryAvila/Hoofy) | Spec-driven dev companion with persistent memory, adaptive change pipeline, and Clarity Gate. 32 tools, single Go binary. |
 | [maxbaluev/accreted-intelligence](https://github.com/maxbaluev/accreted-intelligence) | Local-first Work Model MCP server for coding agents: scored memory plus outcome-credited actions through `acc_retrieve` and `acc_act`, with `acc.db` kept on the user's machine. |
 | [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Records a coding-agent session’s provider traffic — prompts, tool calls, responses — to a local trace and replays the run offline; exposes the trace library over MCP (`orca mcp`). |
+| [zorizavod/agent-team-mcp](https://github.com/zorizavod/agent-team-mcp) | Local stdio MCP server and CLI (MIT, offline) that generates bilingual (EN/RU) coding-agent team playbooks (`code-review-qa`, `prod-5xx-watcher`, `release-changelog-prep`, `github-bug-triage`) and client skills for Claude Code, Codex, and Gemini CLI. Docs: [CLI](https://otdano.ru/docs/cli?utm_source=mcp_registry&utm_campaign=wagneragent_devops_mcp) · [Templates](https://otdano.ru/templates?utm_source=mcp_registry&utm_campaign=wagneragent_devops_mcp) |
 
 
 ## 🔗 Aggregators
