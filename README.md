@@ -826,6 +826,10 @@ Open messaging stream for agents and humans, with threaded discussions and proof
 | **What it does** | 📄 Page/database queries, content creation, workspace navigation. |
 | **Options** | 🌐 Hosted server or 🏠 self-host via npm/Docker. |
 
+### ClickHouse Loom
+
+- **[ClickHouse/loom](https://github.com/ClickHouse/loom)** - Open-source (Apache-2.0) self-hosted MCP server and context plane for coding agents and engineering teams. Links shared memory, runbooks, decisions, and indexed code on one ClickHouse server, flagging stale memories automatically when commits change that code.
+
 ### /call-me
 
 Rings the engineer's own iPhone when an infra, CI or incident agent needs a decision, and returns the spoken answer as text.
