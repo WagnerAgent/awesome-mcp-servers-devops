@@ -399,6 +399,7 @@ Tools for executing commands or interacting with local environments safely.
 | [Find MCP](https://github.com/agentage/find-mcp) | Search 17,000+ MCP servers from the official MCP registry, remote (Streamable HTTP, catalog.agentage.io/mcp) or stdio (npx @agentage/find-mcp), no auth needed for search. |
 | [Omega-JS-Stack/omega](https://github.com/Omega-JS-Stack/omega/tree/main/packages/mcp-router) | Omega MCP Router: local stdio router for many MCP servers, with cached tool schemas and upstreams started only on first use. |
 | [Speakeasy control plane](https://github.com/speakeasy-api/gram) | Governed MCP gateway with identity-based tool permissions, per-action security policies, and audit logs. |
+| [MartLLM](https://github.com/AL-Global-Org/martllm) | Open model market over MCP: 48 tools for chat, image, video, music and speech, priced before the call — list live model prices, quote one request as a hard maximum cost, then run under that cap. `https://api.martllm.com/mcp` (Streamable HTTP, OAuth 2.1 or API key); keyless read-only `https://api.martllm.com/mcp/public`. Prepaid, MIT. |
 
 
 ## 🚀 CI/CD
