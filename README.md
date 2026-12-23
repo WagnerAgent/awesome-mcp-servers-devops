@@ -451,6 +451,18 @@ Self-healing GitHub Actions runners with an official remote MCP server for codin
 | **Maintainer** | 👥 Community |
 | **What it does** | Mobile CI/CD pipeline control. |
 
+### Depot
+
+Official remote MCP server for Depot CI runs, container builds, and usage.
+
+| | |
+|---|---|
+| **Docs** | [Depot MCP docs](https://depot.dev/docs/mcp) |
+| **Maintainer** | 🏷️ Depot (Official) |
+| **What it does** | Diagnoses failed CI runs and container builds from their logs, retries failed jobs, compares usage across workflows, and searches the Depot docs. |
+| **Transports** | 📡 Streamable HTTP, remote only: `https://mcp.depot.dev/mcp` with OAuth sign-in. |
+| **Requires** | ⚠️ A Depot account. |
+
 ### Ghost in the Droid (Android/iOS Device Control)
 
 | | |
