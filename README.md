@@ -718,6 +718,18 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 | **What it does** | 🔍 Malware, known-vulnerability (OSV, GitHub advisories, NVD with CISA KEV and EPSS), typosquat, maintainer-takeover and install-script checks; audits package.json, lockfiles, SBOMs, GitHub repos and PR dependency diffs; CI-ready PASS/WARN/FAIL gate. |
 | **Remote** | 🌐 `https://npmscan.com/api/mcp` (Streamable HTTP, no auth required, read-only). |
 
+### trstctl
+
+Query which workloads depend on a credential before planning a rotation.
+
+| | |
+|---|---|
+| **Repo** | [ctlplne/trstctl](https://github.com/ctlplne/trstctl) |
+| **Docs** | [CLI setup](https://github.com/ctlplne/trstctl/blob/v0.7.5/docs/cli.md#mcp-stdio-transport-mcp-serve) |
+| **Maintainer** | 🏷️ ctlplne studio (Official) |
+| **What it does** | Looks up credentials and the workloads they affect, subject to the caller’s permissions. |
+| **Local** | `trstctl-cli mcp serve` over stdio |
+
 ### Community Security Servers
 
 | Repo | Notes |
