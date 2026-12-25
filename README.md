@@ -747,6 +747,7 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 | [Safeguard](https://safeguard.sh/mcp) | Hosted remote MCP server (OAuth) for software supply chain security: look up projects, SBOMs, findings and vulnerabilities with EPSS and KEV; remote endpoint `https://mcp.safeguard.sh/mcp`. |
 | [Agency Check](https://github.com/CyberStrategy1/agency-check) | Hosted remote MCP (OAuth/Google) that gives a second look before an AI agent buys, sends, books, shares, signs up, or connects an app. Remote endpoint `https://agency-check.app/mcp`; site https://agency-check.app. |
 | [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) | Open-source static scanner for OpenClaw/ClawHub skills (prompt injection, credential reads, remote-exec installs, persistence) plus MCP mode (`npx ironheights` / `ironheights mcp`); early-stage, rule-based. |
+| [NyxSynth/nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) | Zero-dependency Python 3.12 8-tool stdio MCP server (`v0.3.1`, `pip install nyxsynth-mcp`) and paired HTTP 402 SDK enforcing hard per-tx and daily spend caps, recipient allowlists, fail-closed SQLite WAL reservations with 3-state attempt reconciliation, and a 1-call kill-switch; listed on the official MCP Registry (`io.github.NyxSynth/nyxsynth-mcp`). |
 
 ## 📝 Collaboration
 
