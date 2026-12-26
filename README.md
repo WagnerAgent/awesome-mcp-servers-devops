@@ -646,6 +646,7 @@ AWS also provides a [Prometheus MCP Server](https://awslabs.github.io/mcp/server
 | [last9/last9-mcp-server](https://github.com/last9/last9-mcp-server) | Last9 observability. |
 | [Uptrack-App/uptrack-mcp](https://github.com/Uptrack-App/uptrack-mcp) | Uptime monitoring — 10 tools for monitor/incident management. Remote MCP (OAuth 2.0) + stdio. |
 | [CrakSEO MCP suite](https://github.com/CrakSEO/skills) | Hosted MCP tools and agent skills for technical site audits, Search Console/Bing data, URL indexing, rank tracking, backlinks and AI/search visibility monitoring. Skills connect clients to the appropriate remote endpoint; [setup docs](https://docs.crakseo.com/seo-mcp/connect). |
+| [hilling-cybersec/safecli](https://github.com/hilling-cybersec/safecli) | [Hosted MCP](https://safecli.org/docs/agents) returns the observation time, verified public website steps and the next owner test for a release handoff. No key for public checks. |
 
 ### Skald
 
