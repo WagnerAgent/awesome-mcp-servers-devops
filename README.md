@@ -671,6 +671,17 @@ Inspect production AI traces and compare evaluation results during agent release
 | **Endpoint** | `https://noveum.ai/api/mcp` (Streamable HTTP) |
 | **Requires** | Noveum account with OAuth or a Bearer API key; free and paid plans |
 
+### incident-postmortem-mcp
+
+Offline production incident postmortem, log forensics, and SLO error-budget burn-rate MCP server built with the Python standard library.
+
+| | |
+|---|---|
+| **Repo** | [R7lab/incident-postmortem-mcp](https://github.com/R7lab/incident-postmortem-mcp) |
+| **Maintainer** | 👥 Community (R7lab) |
+| **What it does** | Parses Nginx/Caddy, JSONL, and syslog/Kubernetes logs offline; detects rolling z-score error spikes and latency bursts; calculates SLO burn rates; and renders blameless Markdown postmortems with Mermaid timelines. |
+| **Note** | MIT-licensed, zero pip dependencies, stdio and Streamable HTTP transports, multi-arch Docker image on GHCR. |
+
 ## 🔒 Security
 
 ### Snyk
