@@ -321,6 +321,7 @@ Tools for executing commands or interacting with local environments safely.
 | [seifip/kilobat-cli](https://github.com/seifip/kilobat-cli) | Local macOS network diagnostics MCP for Wi‑Fi, DNS, VPN, routes, host/API connectivity and app traffic. Run `kilobat mcp` over stdio; requires macOS 14+ (the separate desktop app is optional and proprietary). |
 | [getremcp/remcp](https://github.com/getremcp/remcp) | OAuth-protected remote MCP for computers explicitly paired by their owner. Supports file operations, terminal commands, process diagnostics, Chromium and native desktop automation; tools can change device state. Hosted endpoint `https://remcp.site/mcp`, public npm client `@remcp/remcp`. |
 | [Nova Terminal Command (CIVAI)](https://github.com/civai-technologies/terminal-command-agent-mcp-by-nova-civai) | Hosted remote MCP (Streamable HTTP) to run shell commands; Nova account required. |
+| [Undertone0809/Cublet](https://github.com/Undertone0809/Cublet) | Local macOS disk space diagnostics and rebuildable cache cleaner MCP over stdio (`cublet-mcp`) for Xcode, Docker, Homebrew, and AI tool caches, with APFS allocation visibility and confirmation-gated cleanup ([cublet.cc/mcp-disk-cleaner/](https://cublet.cc/mcp-disk-cleaner/)). |
 
 ## 🌐 Browser Automation
 
