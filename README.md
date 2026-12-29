@@ -880,6 +880,17 @@ Vulnerability scanning directly from your AI assistant.
 | **What it does** | 🔍 Static analysis, OWASP scanning, custom rule execution. |
 | **Remote** | 🌐 `https://mcp.semgrep.ai` (no auth required). |
 
+### Soloknuckle
+
+Run local checks before committing changes.
+
+| | |
+|---|---|
+| **Repo** | [z99wE/soloknuckle](https://github.com/z99wE/soloknuckle) |
+| **Maintainer** | 👥 z99wE (Community) |
+| **What it does** | Check for secrets, guard against destructive commands and flag flaky tests in development and CI. |
+| **Access** | Local stdio and CLI. |
+
 ### Palisade
 
 Email-authentication security and remediation for domains.
@@ -904,11 +915,34 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 | **What it does** | 🔍 Malware, known-vulnerability (OSV, GitHub advisories, NVD with CISA KEV and EPSS), typosquat, maintainer-takeover and install-script checks; audits package.json, lockfiles, SBOMs, GitHub repos and PR dependency diffs; CI-ready PASS/WARN/FAIL gate. |
 | **Remote** | 🌐 `https://npmscan.com/api/mcp` (Streamable HTTP, no auth required, read-only). |
 
+### OffSeq Threat Radar
+
+Prioritize patches for software in your builds.
+
+| | |
+|---|---|
+| **Docs** | [Radar MCP docs](https://radar.offseq.com/api-docs?tab=mcp) |
+| **Maintainer** | 🏷️ OffSeq (Official) |
+| **What it does** | Check SBOMs and lockfiles against vulnerability intelligence and rank fixes using CISA KEV and EPSS data. |
+| **Access** | Hosted MCP with an API key. |
+
+### IPGeolocation.io
+
+Investigate IP addresses from access logs and failed sign-ins.
+
+| | |
+|---|---|
+| **Repo** | [IPGeolocation/ipgeolocation-io-mcp](https://github.com/IPGeolocation/ipgeolocation-io-mcp) |
+| **Docs** | [Installation and tool guide](https://ipgeolocation.io/integrations/ipgeolocation-io-mcp) |
+| **Maintainer** | 🏷️ IPGeolocation.io (Official) |
+| **What it does** | Enrich alerts with network, ASN, location and abuse contact data, including proxy and VPN signals. |
+| **Access** | Local or hosted MCP with an API key. |
+
 ### Community Security Servers
 
 | Repo | Notes |
 |------|-------|
-| [zyx77550/sparda](https://github.com/zyx77550/sparda) | Proof-Carrying Code and deterministic security gate for AI agents. |
+| [zakariagharzouli/sparda](https://github.com/zakariagharzouli/sparda) | Proof-Carrying Code and deterministic security gate for AI agents. |
 | [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | Ghidra reverse engineering. |
 | [13bm/GhidraMCP](https://github.com/13bm/GhidraMCP) | Ghidra analysis tools. |
 | [BurtTheCoder/mcp-shodan](https://github.com/BurtTheCoder/mcp-shodan) | Shodan search + CVE data. |
@@ -936,6 +970,9 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 | [Agency Check](https://github.com/CyberStrategy1/agency-check) | Hosted remote MCP (OAuth/Google) that gives a second look before an AI agent buys, sends, books, shares, signs up, or connects an app. Remote endpoint `https://agency-check.app/mcp`; site https://agency-check.app. |
 | [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) | Open-source static scanner for OpenClaw/ClawHub skills (prompt injection, credential reads, remote-exec installs, persistence) plus MCP mode (`npx ironheights` / `ironheights mcp`); early-stage, rule-based. |
 | [CraftCamp Domain Enricher](https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html) | Check MX, SPF and DMARC records for your domains through a hosted Apify MCP server. |
+| [zColdWater/mcp-launch-audit](https://github.com/zColdWater/mcp-launch-audit) | Review launch readiness for your own domains, including SPF, DKIM and DMARC configuration. |
+| [jonadas-tech/agentic-perimeter](https://github.com/jonadas-tech/agentic-perimeter) | Compare your organization’s MCP Registry entries with package metadata from npm and PyPI to review provenance. |
+| [irthlabs/caelo](https://github.com/irthlabs/caelo) | Run local static checks for exposed secrets and unsafe access rules in application code. |
 
 ## 📝 Collaboration
 
