@@ -362,6 +362,7 @@ Tools for executing commands or interacting with local environments safely.
 | [ezyang/codemcp](https://github.com/ezyang/codemcp) | Simple coding agent MCP. |
 | [Wolfe-Jam/claude-faf-mcp](https://github.com/Wolfe-Jam/claude-faf-mcp) | Persistent project context tools. |
 | [contextstream/mcp-server](https://github.com/contextstream/mcp-server) | Shared project context for AI coding agents — hosted MCP with code search plus decisions, lessons, and plans. https://contextstream.io · https://mcp.contextstream.io/mcp |
+| [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | Multi-agent MCP collaboration rooms and local `node:sqlite` Desktop hub (`127.0.0.1:8787`, Apache-2.0/MIT) connecting coding agents across 15 harnesses for cross-model PR/diff reviews, proposal voting, OKRs, and `@mention` wakeups (plus optional hosted relay). |
 | [juehang/vscode-mcp-server](https://github.com/juehang/vscode-mcp-server) | VS Code workspace tooling. |
 | [doggybee/mcp-server-leetcode](https://github.com/doggybee/mcp-server-leetcode) | LeetCode problem access. |
 | [jinzcdev/leetcode-mcp-server](https://github.com/jinzcdev/leetcode-mcp-server) | LeetCode (global/China) access. |
