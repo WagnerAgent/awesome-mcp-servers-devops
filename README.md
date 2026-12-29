@@ -742,6 +742,13 @@ AWS also provides a [Prometheus MCP Server](https://awslabs.github.io/mcp/server
 | [CrakSEO MCP suite](https://github.com/CrakSEO/skills) | Hosted MCP tools and agent skills for technical site audits, Search Console/Bing data, URL indexing, rank tracking, backlinks and AI/search visibility monitoring. Skills connect clients to the appropriate remote endpoint; [setup docs](https://docs.crakseo.com/seo-mcp/connect). |
 | [CraftCamp Technical SEO Auditor](https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html) | Check robots.txt, XML sitemaps and llms.txt after a site deployment through hosted Apify MCP. |
 | [nks-hub/zabbix-mcp](https://github.com/nks-hub/zabbix-mcp) | Read Zabbix triggers, problems and metric history and acknowledge or suppress events over local stdio. |
+| [Spooky Particles](https://spookyparticles.com/docs/mcp-server) | Monitor apps and scheduled jobs, inspect failed checks and manage alert channels with a scoped API key. |
+| [geekflare/geekflare-api-mcp](https://github.com/geekflare/geekflare-api-mcp) | Check site availability and load time by region, run Lighthouse audits and verify DNS records and redirects. |
+| [12happyhq/12happy-mcp](https://github.com/12happyhq/12happy-mcp) | Manage uptime monitors, inspect response times and incidents, and schedule maintenance windows for deployments. |
+| [prajwal89/laravel-logs-mcp](https://github.com/prajwal89/laravel-logs-mcp) | Read Laravel logs with pagination, severity filters and secret redaction. Local stdio or authenticated HTTP. |
+| [clira-dev/ezstat-mcp-server](https://github.com/clira-dev/ezstat-mcp-server) | Record custom metrics, query time series and manage alerts in EzStat. Hosted MCP or local stdio. |
+| [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) | Query Zabbix hosts and metrics, generate graphs and PDF reports, and forecast capacity with configurable read-only access. |
+| [ctlplne/probectl](https://github.com/ctlplne/probectl) | Correlate network incidents with flow data and configuration changes. [MCP reference](https://github.com/ctlplne/probectl/blob/v0.7.10/docs/mcp.md). |
 
 ### Skald
 
