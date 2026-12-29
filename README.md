@@ -366,6 +366,7 @@ Tools for executing commands or interacting with local environments safely.
 | [doggybee/mcp-server-leetcode](https://github.com/doggybee/mcp-server-leetcode) | LeetCode problem access. |
 | [jinzcdev/leetcode-mcp-server](https://github.com/jinzcdev/leetcode-mcp-server) | LeetCode (global/China) access. |
 | [willibrandon/CursorMCPMonitor](https://github.com/willibrandon/CursorMCPMonitor) | MCP monitoring for Cursor. |
+| [BullModel/bullmodel-mcp](https://github.com/BullModel/bullmodel-mcp) | Compare model pricing, cache discounts and throughput, estimate token budgets and generate coding agent configurations. Local stdio, no API key required. |
 | [Necmttn/ax](https://github.com/Necmttn/ax) | Local telemetry and cost analytics for AI coding-agent sessions, tools, and skills. |
 | [SKULLFIRE07/cortex-memory](https://github.com/SKULLFIRE07/cortex-memory) | Persistent AI memory for coding assistants. Auto-captures decisions, patterns, and context. VSCode extension + CLI + MCP server. |
 | [claw-army/claude-node](https://github.com/claw-army/claude-node) | Python subprocess bridge for Claude Code CLI. |
