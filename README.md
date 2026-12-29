@@ -412,6 +412,9 @@ Tools for executing commands or interacting with local environments safely.
 | [Find MCP](https://github.com/agentage/find-mcp) | Search 17,000+ MCP servers from the official MCP registry, remote (Streamable HTTP, catalog.agentage.io/mcp) or stdio (npx @agentage/find-mcp), no auth needed for search. |
 | [Omega-JS-Stack/omega](https://github.com/Omega-JS-Stack/omega/tree/main/packages/mcp-router) | Omega MCP Router: local stdio router for many MCP servers, with cached tool schemas and upstreams started only on first use. |
 | [Speakeasy control plane](https://github.com/speakeasy-api/gram) | Governed MCP gateway with identity-based tool permissions, per-action security policies, and audit logs. |
+| [Agent Coach (Upskill)](https://upskill.coach/docs/mcp) | Search a catalog of agent skills and MCP servers and inspect each entry’s source and license. |
+| [Zaru](https://myzaru.com/guides/one-endpoint-for-every-tool) | Connect GitHub and Carbon Forge through one hosted gateway with per-client tool profiles and approvals for writes. |
+| [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) | Compare model prices and quote inference requests before sending workloads through the hosted MartLLM gateway. |
 
 
 ## 🚀 CI/CD
@@ -846,6 +849,17 @@ Open messaging stream for agents and humans, with threaded discussions and proof
 | **What it does** | 📄 Page/database queries, content creation, workspace navigation. |
 | **Options** | 🌐 Hosted server or 🏠 self-host via npm/Docker. |
 
+### ClickHouse Loom
+
+Share engineering context between coding agents.
+
+| | |
+|---|---|
+| **Repo** | [ClickHouse/loom](https://github.com/ClickHouse/loom) |
+| **Maintainer** | 🏷️ ClickHouse (Official) |
+| **What it does** | Link decisions and shared notes to indexed code and flag stale references when the underlying code changes. |
+| **Access** | Self-hosted with ClickHouse. |
+
 ### /call-me
 
 Rings the engineer's own iPhone when an infra, CI or incident agent needs a decision, and returns the spoken answer as text.
@@ -913,6 +927,7 @@ Requirements:
 - [MCP Reference Servers](https://github.com/modelcontextprotocol/servers)
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 - [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients)
+- [awesome-mcp-servers (open-lists)](https://github.com/open-lists/awesome-mcp-servers)
 - [awesome](https://github.com/sindresorhus/awesome)
 - [FastMCP (jlowin)](https://github.com/jlowin/fastmcp)
 - [FastMCP (punkpeye)](https://github.com/punkpeye/fastmcp)
