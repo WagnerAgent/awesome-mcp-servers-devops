@@ -731,6 +731,7 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 | [girste/mcp-cybersec-watchdog](https://github.com/girste/mcp-cybersec-watchdog) | Linux security audit. |
 | [qianniuspace/mcp-security-audit](https://github.com/qianniuspace/mcp-security-audit) | npm dependency audits. |
 | [rad-security/mcp-server](https://github.com/rad-security/mcp-server) | Kubernetes security insights. |
+| [mikrotik-mcp/mikrotik-mcp](https://github.com/mikrotik-mcp/mikrotik-mcp) | Test firewall changes offline against RouterOS configuration exports. The [simulator](https://mikrotik-mcp.usestrict.dev/docs/guides/simulator) traces packets and checks expected verdicts in regression tests. |
 | [roadwy/cve-search_mcp](https://github.com/roadwy/cve-search_mcp) | CVE-Search API. |
 | [operantlabs/operant-mcp](https://github.com/operantlabs/operant-mcp) | 51 security testing tools for pentesting, vulnerability scanning, and security auditing. |
 | [securityfortech/secops-mcp](https://github.com/securityfortech/secops-mcp) | Security testing toolbox. |
