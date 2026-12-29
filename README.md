@@ -675,6 +675,10 @@ Manage compute across independent hosting providers.
 | [apidly-ltd/apidly-mcp](https://github.com/apidly-ltd/apidly-mcp) | Compare GPU prices and manage GPU instances and serverless endpoints. Local stdio with API key, read-only by default. |
 | [Sandscale MCP](https://docs.sandscale.dev/reference/mcp) | Create cloud sandboxes, run commands and manage files from a coding agent. Remote MCP or local stdio. |
 | [DanielChernov7/nocthost-mcp](https://github.com/DanielChernov7/nocthost-mcp) | Compare provider prices and manage cloud and bare-metal servers through a single NoctHost account. |
+| [pjrpjr/compute-token-egress-empire](https://github.com/pjrpjr/compute-token-egress-empire) | Compare cloud egress costs across AWS, Google Cloud, Cloudflare R2 and Backblaze B2. Includes a [companion CI cost check](https://github.com/pjrpjr/cloud-egress-finops-guard). |
+| [staccDOTsol/holosol-iaas](https://github.com/staccDOTsol/holosol-iaas) | Holosol SuperRPC provides metered JSON-RPC infrastructure for Solana and EVM networks through hosted MCP. |
+| [BlenderAPI](https://blenderapi.com/mcp) | Run Blender rendering jobs on cloud GPUs from CI, with cost estimates and output downloads. Requires an API key for rendering. |
+| [motsell/vps-catalog-mcp](https://github.com/motsell/vps-catalog-mcp) | Filter MOTSELL VPS plans by CPU, memory, storage and rental term. Read-only local stdio server. |
 
 ## 📊 Observability
 
