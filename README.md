@@ -938,6 +938,42 @@ Investigate IP addresses from access logs and failed sign-ins.
 | **What it does** | Enrich alerts with network, ASN, location and abuse contact data, including proxy and VPN signals. |
 | **Access** | Local or hosted MCP with an API key. |
 
+### ShipReady Metrics
+
+Review security readiness before a release.
+
+| | |
+|---|---|
+| **Repo** | [persooninc/shipreadymetrics-mcp](https://github.com/persooninc/shipreadymetrics-mcp) |
+| **Docs** | [ShipReady MCP docs](https://shipreadymetrics.com/mcp-docs) |
+| **Maintainer** | 🏷️ Persoon.ai (Official) |
+| **What it does** | Review a public GitHub repository and prioritize security findings for remediation. |
+| **Access** | Hosted, public repositories only. |
+
+### QuorumProof
+
+Check domain settings and application behavior before deployment.
+
+| | |
+|---|---|
+| **Repo** | [Quorum-Proof/quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) |
+| **Docs** | [QuorumProof MCP docs](https://quorumproof.com/docs/) |
+| **Maintainer** | 🏷️ QuorumProof (Official) |
+| **What it does** | Review DNS, SPF, DMARC, CAA and DNSSEC configuration or compare rounding behavior in .NET and SQL Server. |
+| **Access** | Remote MCP over Streamable HTTP. |
+
+### trstctl
+
+Review credential dependencies before rotation.
+
+| | |
+|---|---|
+| **Repo** | [ctlplne/trstctl](https://github.com/ctlplne/trstctl) |
+| **Docs** | [CLI setup](https://github.com/ctlplne/trstctl/blob/v0.7.5/docs/cli.md) |
+| **Maintainer** | 🏷️ ctlplne studio (Official) |
+| **What it does** | Inspect credentials and affected workloads within the caller’s tenant and permissions. |
+| **Access** | Local stdio via `trstctl-cli mcp serve`. |
+
 ### Community Security Servers
 
 | Repo | Notes |
@@ -973,6 +1009,10 @@ Investigate IP addresses from access logs and failed sign-ins.
 | [zColdWater/mcp-launch-audit](https://github.com/zColdWater/mcp-launch-audit) | Review launch readiness for your own domains, including SPF, DKIM and DMARC configuration. |
 | [jonadas-tech/agentic-perimeter](https://github.com/jonadas-tech/agentic-perimeter) | Compare your organization’s MCP Registry entries with package metadata from npm and PyPI to review provenance. |
 | [irthlabs/caelo](https://github.com/irthlabs/caelo) | Run local static checks for exposed secrets and unsafe access rules in application code. |
+| [Scavenger Security Labs](https://api.leanupjs.org/docs) | Hosted URL safety, package supply chain and domain DNS checks with per-request billing. |
+| [Dexmond-Technologies/dexmond-sdk](https://github.com/Dexmond-Technologies/dexmond-sdk/tree/main/packages/mcp-server) | Check code for leaked secrets and review PostgreSQL and Supabase row-level security policies before opening a PR. |
+| [HailBytes/security-mcp](https://github.com/HailBytes/security-mcp) | Prioritize patches using CVE, KEV and EPSS data, compare SBOMs and review mail authentication settings. |
+| [claytoncybersecurity/claytoncyber-mcp](https://github.com/claytoncybersecurity/claytoncyber-mcp) | The DevSecOps endpoint reviews Terraform, Kubernetes manifests, Dockerfiles and GitHub Actions workflows using static checks. |
 
 ## 📝 Collaboration
 
