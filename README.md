@@ -774,6 +774,75 @@ Inspect production AI traces and compare evaluation results during agent release
 | **Endpoint** | `https://noveum.ai/api/mcp` (Streamable HTTP) |
 | **Requires** | Noveum account with OAuth or a Bearer API key; free and paid plans |
 
+### LogBrew
+
+Trace production errors back to affected requests and releases.
+
+| | |
+|---|---|
+| **Repo** | [LogBrewCo/mcp](https://github.com/LogBrewCo/mcp) |
+| **Docs** | [LogBrew MCP setup](https://docs.logbrew.co/guides/mcp) |
+| **Maintainer** | 🏷️ LogBrew (Official) |
+| **What it does** | Read issues, logs, spans, metrics and releases. An optional write scope allows issue triage. |
+| **Access** | Hosted MCP with OAuth. |
+
+### Runheed
+
+Investigate production exceptions from a coding agent.
+
+| | |
+|---|---|
+| **Repo** | [getrunheed/runheed-plugin](https://github.com/getrunheed/runheed-plugin) |
+| **Docs** | [Runheed MCP docs](https://runheed.com/mcp-server) |
+| **Maintainer** | 🏷️ Runheed (Official) |
+| **What it does** | Search error groups, inspect stack traces and breadcrumbs, and resolve errors with a note identifying the fix. |
+| **Access** | Hosted MCP with OAuth or an API key. |
+
+### traceroot
+
+Investigate AI agent failures across traces and sessions.
+
+| | |
+|---|---|
+| **Repo** | [traceroot-ai/traceroot](https://github.com/traceroot-ai/traceroot) |
+| **Docs** | [traceroot MCP setup](https://traceroot.ai/docs/mcp/get-started) |
+| **Maintainer** | 🏷️ traceroot (Official) |
+| **What it does** | Read traces, findings, alerts and evaluation runs, or query trace data using read-only SQL. |
+| **Access** | Hosted or self-hosted MCP. |
+
+### ZeroLog Infrastructure Reference
+
+Decode hardware alerts during incident response.
+
+| | |
+|---|---|
+| **Docs** | [ZeroLog API and MCP docs](https://infrastructure-reference.zerolog.ch/api-docs) |
+| **Maintainer** | 🏷️ ZeroLog (Official) |
+| **What it does** | Resolve SNMP OIDs and MIB names and look up published hardware event codes, including Dell iDRAC events. |
+| **Access** | Read-only hosted MCP. Some error-code namespaces are withheld. |
+
+### Agnost AI
+
+Investigate failures in production AI agents.
+
+| | |
+|---|---|
+| **Docs** | [Agnost AI MCP guide](https://docs.agnost.ai/agnost-mcp-server) |
+| **Maintainer** | 🏷️ Agnost AI (Official) |
+| **What it does** | Review conversations, tool calls, alerts and evaluations, and test new evaluators against recent logs. |
+| **Access** | Hosted MCP with OAuth. |
+
+### incident-postmortem-mcp
+
+Prepare incident reports without uploading production logs.
+
+| | |
+|---|---|
+| **Repo** | [R7lab/incident-postmortem-mcp](https://github.com/R7lab/incident-postmortem-mcp) |
+| **Maintainer** | 👥 R7lab (Community) |
+| **What it does** | Parse web server and application logs, identify error spikes, calculate SLO burn rates and generate Markdown postmortems with timelines. |
+| **Access** | Local stdio or Streamable HTTP. |
+
 ## 🔒 Security
 
 ### Snyk
