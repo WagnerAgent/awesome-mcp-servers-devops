@@ -1019,6 +1019,7 @@ Review credential dependencies before rotation.
 | [iix-ai/crashield](https://github.com/iix-ai/crashield) | Generate CycloneDX SBOMs and check dependencies against OSV from CI or a local stdio server. |
 | [iix-ai/launchshield-mcp](https://github.com/iix-ai/launchshield-mcp) | Review your own site’s launch readiness, including security configuration and accessibility checks. |
 | [lazarus426666/toolshield-audit](https://github.com/lazarus426666/toolshield-audit) | Review MCP configurations, agent rules, Dockerfiles and GitHub Actions workflows with a hosted server or local CLI. |
+| [remmapai/remmap](https://github.com/remmapai/remmap) | Audit MCP configs, agent skills, instruction files, CI workflows and infrastructure files offline, with SARIF and OCSF output. |
 
 ## 📝 Collaboration
 
