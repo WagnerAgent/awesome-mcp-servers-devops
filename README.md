@@ -448,6 +448,17 @@ GitOps deployment management via AI.
 | **Maintainer** | 👥 Community |
 | **What it does** | Workflow runs, logs, and pipeline management. |
 
+### Agent CI
+
+Check agent changes for regressions in CI.
+
+| | |
+|---|---|
+| **Repo** | [rxlee123/agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server) |
+| **Maintainer** | 👥 rxlee123 (Community) |
+| **What it does** | Compare evaluation runs, audit token costs and retries, score retrieval results and detect breaking MCP manifest changes. |
+| **Access** | Local stdio with offline checks. |
+
 ### Latchkey
 
 Self-healing GitHub Actions runners with an official remote MCP server for coding agents.
@@ -467,6 +478,17 @@ Self-healing GitHub Actions runners with an official remote MCP server for codin
 | **Maintainer** | 👥 Community |
 | **What it does** | Mobile CI/CD pipeline control. |
 
+### Depot
+
+Diagnose CI and container build failures.
+
+| | |
+|---|---|
+| **Docs** | [Depot MCP docs](https://depot.dev/docs/mcp) |
+| **Maintainer** | 🏷️ Depot (Official) |
+| **What it does** | Read CI runs and build logs, compare workflow usage and search Depot documentation. |
+| **Access** | Hosted MCP with OAuth and a Depot account. |
+
 ### Ghost in the Droid (Android/iOS Device Control)
 
 | | |
@@ -476,6 +498,18 @@ Self-healing GitHub Actions runners with an official remote MCP server for codin
 | **Install** | `pip install ghost-in-the-droid` |
 | **What it does** | Give any LLM agent a real Android or iPhone as its body. 62 MCP tools: tap, swipe, screenshot, screen-tree reading, app launch, on-device inference (llama.cpp/MediaPipe/MLX). Docker+KVM emulator pools for Android device farms in CI/CD pipelines. |
 | **Transports** | 📡 stdio |
+
+### TestMu Embody
+
+Test builds on leased devices and desktops.
+
+| | |
+|---|---|
+| **Repo** | [LambdaTest/embody](https://github.com/LambdaTest/embody) |
+| **Docs** | [Embody overview](https://www.testmuai.com/support/docs/embody-overview/) |
+| **Maintainer** | 🏷️ TestMu AI (Official) |
+| **What it does** | Install builds, interact with the screen and collect logs on real mobile devices, simulators, emulators and desktop environments. |
+| **Access** | Hosted service with remote and stdio options. |
 
 ### Spinnaker
 
@@ -488,6 +522,28 @@ Exposes a Spinnaker instance as an MCP server through the Gate API.
 | **Maintainer** | 👥 Community |
 | **What it does** | Applications, pipelines, executions, deployment strategies and infrastructure (37 tools), with a read-only toolset. |
 | **Transports** | 📡 stdio, HTTP. |
+
+### Buddy
+
+Run CI/CD pipelines and manage deployments in Buddy.
+
+| | |
+|---|---|
+| **Docs** | [Buddy MCP docs](https://buddy.works/docs/ai-agents/mcp) |
+| **Maintainer** | 🏷️ Buddy (Official) |
+| **What it does** | Trigger and monitor pipelines, inspect build logs, create sandboxes and manage deployments across environments. |
+| **Access** | Remote HTTP with regional endpoints, OAuth or a bearer token. |
+
+### Specita
+
+Inspect the evidence behind a web, API or mobile release.
+
+| | |
+|---|---|
+| **Docs** | [Specita MCP guide](https://specita.com/docs/mcp) |
+| **Maintainer** | 🏷️ Specita (Official) |
+| **What it does** | Connect release findings to source changes, CI deliveries, app store status and Sentry data. |
+| **Access** | Read-only remote MCP with OAuth. |
 
 ### DevOps Visibility
 
@@ -507,6 +563,8 @@ Exposes a Spinnaker instance as an MCP server through the Gate API.
 | [joeyycli/constitution-lint-action](https://github.com/joeyycli/constitution-lint-action) | GitHub Action + MCP server that lints CLAUDE.md-style agent constitution files for missing operational guardrails (spend limits, injection defense, escalation paths, secrets rules). |
 | [MohammadHijjawi97/since-cutoff](https://github.com/MohammadHijjawi97/since-cutoff) | GitHub Action + MCP server that lists the APIs of pinned Python dependencies that changed after a coding model's training cutoff; with `check-notes: true` it fails the job when the AGENTS.md notes no longer match the lockfile. |
 | [emirmrkaljevic/behave](https://github.com/emirmrkaljevic/behave) | Records how a CLI behaves (stdout, stderr, exit code per flag and input) as YAML golden tests and replays them in CI or against a rewrite, with JUnit output. `behave mcp` exposes probing, adding cases and diffing over stdio. |
+| [francis-lhj1994/levelpdf-mcp](https://github.com/francis-lhj1994/levelpdf-mcp) | Validate generated invoice XML and PDF artifacts in CI with LevelPDF and its [companion GitHub Action](https://github.com/francis-lhj1994/einvoice-validator-action). |
+| [Liebreich-Software/liebreich-mcp-compliance](https://github.com/Liebreich-Software/liebreich-mcp-compliance) | Validate XRechnung documents through MCP and run offline preflight checks on generated invoices in CI. |
 
 ### Build Tools
 
