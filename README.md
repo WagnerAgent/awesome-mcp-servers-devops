@@ -143,6 +143,17 @@ Secrets management via MCP.
 | **What it does** | Mount management, KV operations, secrets access. |
 | **Status** | 🧪 Beta — ⚠️ secrets exposure requires trusted clients. |
 
+### Resync
+
+Manage application secrets across projects and environments.
+
+| | |
+|---|---|
+| **Docs** | [Resync MCP guide](https://resyncsecrets.com/mcp) |
+| **Maintainer** | 🏷️ Devino (Official) |
+| **What it does** | List key names and preview changes before setting or deleting keys. Reading secret values is disabled by default and requires an organization owner to enable it. |
+| **Access** | Hosted MCP with OAuth. |
+
 ### Pulumi
 
 | | |
@@ -321,6 +332,12 @@ Tools for executing commands or interacting with local environments safely.
 | [seifip/kilobat-cli](https://github.com/seifip/kilobat-cli) | Local macOS network diagnostics MCP for Wi‑Fi, DNS, VPN, routes, host/API connectivity and app traffic. Run `kilobat mcp` over stdio; requires macOS 14+ (the separate desktop app is optional and proprietary). |
 | [getremcp/remcp](https://github.com/getremcp/remcp) | OAuth-protected remote MCP for computers explicitly paired by their owner. Supports file operations, terminal commands, process diagnostics, Chromium and native desktop automation; tools can change device state. Hosted endpoint `https://remcp.site/mcp`, public npm client `@remcp/remcp`. |
 | [Nova Terminal Command (CIVAI)](https://github.com/civai-technologies/terminal-command-agent-mcp-by-nova-civai) | Hosted remote MCP (Streamable HTTP) to run shell commands; Nova account required. |
+| [Shellway](https://getshellway.com/connect/) | Manage files and run commands on your own paired computers through a hosted server. Supports read-only access and folder restrictions. |
+| [ACCSCI/Tarmac](https://github.com/ACCSCI/Tarmac) | Inspect a fleet of devices, deploy services, read logs and schedule tasks through a self-hosted control plane. |
+| [nks-hub/remote-cmd](https://github.com/nks-hub/remote-cmd) | Self-hosted relay for running administrative tasks and transferring files on your own Windows, Linux and macOS machines. |
+| [shareefsakk2/shellleap](https://github.com/shareefsakk2/shellleap) | Use saved SSH and SFTP connections from a local MCP server with per-agent permissions and optional approvals. |
+| [cqkking/gemini-wsl-mcp](https://github.com/cqkking/gemini-wsl-mcp) | Connect MCP clients to your WSL2, Linux and OpenWrt systems through Tailscale SSH with configurable command allowlists. |
+| [Undertone0809/Cublet](https://github.com/Undertone0809/Cublet) | Inspect macOS disk usage and reclaim rebuildable Xcode, Docker and Homebrew caches with confirmation. [MCP setup](https://cublet.cc/mcp-disk-cleaner/). |
 
 ## 🌐 Browser Automation
 
@@ -342,6 +359,8 @@ Tools for executing commands or interacting with local environments safely.
 | [autonomous-testing/wopee-mcp](https://www.npmjs.com/package/wopee-mcp) | AI testing agents for web apps — dispatch test runs, analysis crawls, and AI agent tests, fetch artifacts and project status. |
 | [vostride/agent-qa](https://github.com/vostride/agent-qa) | Natural-language web and mobile regression testing through MCP with persistent memory and self-healing execution. |
 | [SergiuPogor/CurlShot](https://github.com/SergiuPogor/CurlShot) | Hosted remote MCP server for CurlShot: agents screenshot any URL as PNG, JPEG, WebP or PDF on desktop or mobile devices, e.g. to check a deploy. |
+| [DO-SAY-GO/gripui](https://github.com/DO-SAY-GO/gripui) | Check a deployment in your own Chrome or Firefox session with structured page snapshots and human handoff for sign-in. Commercial license. |
+| [joenayer/computer-use-mini](https://github.com/joenayer/computer-use-mini) | Local browser and desktop automation for Chrome, with shell and file access. Supports HTTP and stdio. |
 
 ## ⚙️ Code Execution
 
@@ -352,6 +371,7 @@ Tools for executing commands or interacting with local environments safely.
 | [alfonsograziano/node-code-sandbox-mcp](https://github.com/alfonsograziano/node-code-sandbox-mcp) | Node.js Docker sandbox. |
 | [ckanthony/openapi-mcp](https://github.com/ckanthony/openapi-mcp) | Access APIs from OpenAPI specs. |
 | [Nova Code Interpreter (CIVAI)](https://github.com/civai-technologies/code-interpreter-agent-mcp-by-nova-civai) | Hosted remote MCP (Streamable HTTP) sandbox for code execution; Nova account required. |
+| [kosa8 Cloud MCP](https://docs.kosa8.com/guides/cloud-mcp/) | Run code in hosted microVM sandboxes with file access, snapshots, preview URLs and egress controls. Requires a kosa8 account. |
 
 ## 🤖 Coding Agents
 
@@ -373,6 +393,9 @@ Tools for executing commands or interacting with local environments safely.
 | [HendryAvila/Hoofy](https://github.com/HendryAvila/Hoofy) | Spec-driven dev companion with persistent memory, adaptive change pipeline, and Clarity Gate. 32 tools, single Go binary. |
 | [maxbaluev/accreted-intelligence](https://github.com/maxbaluev/accreted-intelligence) | Local-first Work Model MCP server for coding agents: scored memory plus outcome-credited actions through `acc_retrieve` and `acc_act`, with `acc.db` kept on the user's machine. |
 | [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Records a coding-agent session’s provider traffic — prompts, tool calls, responses — to a local trace and replays the run offline; exposes the trace library over MCP (`orca mcp`). |
+| [phnx-labs/rush-mcp](https://github.com/phnx-labs/rush-mcp) | Delegate failing CI investigations, test fixes and pull request reviews to a hosted coding agent. Requires a Rush account. |
+| [zorizavod/agent-team-mcp](https://github.com/zorizavod/agent-team-mcp) | Generate local coding agent playbooks for PR reviews, production error monitoring and release notes. |
+| [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | Coordinate multiple coding agents in shared rooms for diff reviews, PR discussions and proposal voting. |
 
 
 ## 🔗 Aggregators
@@ -400,6 +423,9 @@ Tools for executing commands or interacting with local environments safely.
 | [Find MCP](https://github.com/agentage/find-mcp) | Search 17,000+ MCP servers from the official MCP registry, remote (Streamable HTTP, catalog.agentage.io/mcp) or stdio (npx @agentage/find-mcp), no auth needed for search. |
 | [Omega-JS-Stack/omega](https://github.com/Omega-JS-Stack/omega/tree/main/packages/mcp-router) | Omega MCP Router: local stdio router for many MCP servers, with cached tool schemas and upstreams started only on first use. |
 | [Speakeasy control plane](https://github.com/speakeasy-api/gram) | Governed MCP gateway with identity-based tool permissions, per-action security policies, and audit logs. |
+| [Agent Coach (Upskill)](https://upskill.coach/docs/mcp) | Search a catalog of agent skills and MCP servers and inspect each entry’s source and license. |
+| [Zaru](https://myzaru.com/guides/one-endpoint-for-every-tool) | Connect GitHub and Carbon Forge through one hosted gateway with per-client tool profiles and approvals for writes. |
+| [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) | Compare model prices and quote inference requests before sending workloads through the hosted MartLLM gateway. |
 
 
 ## 🚀 CI/CD
@@ -433,6 +459,17 @@ GitOps deployment management via AI.
 | **Maintainer** | 👥 Community |
 | **What it does** | Workflow runs, logs, and pipeline management. |
 
+### Agent CI
+
+Check agent changes for regressions in CI.
+
+| | |
+|---|---|
+| **Repo** | [rxlee123/agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server) |
+| **Maintainer** | 👥 rxlee123 (Community) |
+| **What it does** | Compare evaluation runs, audit token costs and retries, score retrieval results and detect breaking MCP manifest changes. |
+| **Access** | Local stdio with offline checks. |
+
 ### Latchkey
 
 Self-healing GitHub Actions runners with an official remote MCP server for coding agents.
@@ -452,6 +489,17 @@ Self-healing GitHub Actions runners with an official remote MCP server for codin
 | **Maintainer** | 👥 Community |
 | **What it does** | Mobile CI/CD pipeline control. |
 
+### Depot
+
+Diagnose CI and container build failures.
+
+| | |
+|---|---|
+| **Docs** | [Depot MCP docs](https://depot.dev/docs/mcp) |
+| **Maintainer** | 🏷️ Depot (Official) |
+| **What it does** | Read CI runs and build logs, compare workflow usage and search Depot documentation. |
+| **Access** | Hosted MCP with OAuth and a Depot account. |
+
 ### Ghost in the Droid (Android/iOS Device Control)
 
 | | |
@@ -461,6 +509,18 @@ Self-healing GitHub Actions runners with an official remote MCP server for codin
 | **Install** | `pip install ghost-in-the-droid` |
 | **What it does** | Give any LLM agent a real Android or iPhone as its body. 62 MCP tools: tap, swipe, screenshot, screen-tree reading, app launch, on-device inference (llama.cpp/MediaPipe/MLX). Docker+KVM emulator pools for Android device farms in CI/CD pipelines. |
 | **Transports** | 📡 stdio |
+
+### TestMu Embody
+
+Test builds on leased devices and desktops.
+
+| | |
+|---|---|
+| **Repo** | [LambdaTest/embody](https://github.com/LambdaTest/embody) |
+| **Docs** | [Embody overview](https://www.testmuai.com/support/docs/embody-overview/) |
+| **Maintainer** | 🏷️ TestMu AI (Official) |
+| **What it does** | Install builds, interact with the screen and collect logs on real mobile devices, simulators, emulators and desktop environments. |
+| **Access** | Hosted service with remote and stdio options. |
 
 ### Spinnaker
 
@@ -473,6 +533,28 @@ Exposes a Spinnaker instance as an MCP server through the Gate API.
 | **Maintainer** | 👥 Community |
 | **What it does** | Applications, pipelines, executions, deployment strategies and infrastructure (37 tools), with a read-only toolset. |
 | **Transports** | 📡 stdio, HTTP. |
+
+### Buddy
+
+Run CI/CD pipelines and manage deployments in Buddy.
+
+| | |
+|---|---|
+| **Docs** | [Buddy MCP docs](https://buddy.works/docs/ai-agents/mcp) |
+| **Maintainer** | 🏷️ Buddy (Official) |
+| **What it does** | Trigger and monitor pipelines, inspect build logs, create sandboxes and manage deployments across environments. |
+| **Access** | Remote HTTP with regional endpoints, OAuth or a bearer token. |
+
+### Specita
+
+Inspect the evidence behind a web, API or mobile release.
+
+| | |
+|---|---|
+| **Docs** | [Specita MCP guide](https://specita.com/docs/mcp) |
+| **Maintainer** | 🏷️ Specita (Official) |
+| **What it does** | Connect release findings to source changes, CI deliveries, app store status and Sentry data. |
+| **Access** | Read-only remote MCP with OAuth. |
 
 ### DevOps Visibility
 
@@ -492,6 +574,8 @@ Exposes a Spinnaker instance as an MCP server through the Gate API.
 | [joeyycli/constitution-lint-action](https://github.com/joeyycli/constitution-lint-action) | GitHub Action + MCP server that lints CLAUDE.md-style agent constitution files for missing operational guardrails (spend limits, injection defense, escalation paths, secrets rules). |
 | [MohammadHijjawi97/since-cutoff](https://github.com/MohammadHijjawi97/since-cutoff) | GitHub Action + MCP server that lists the APIs of pinned Python dependencies that changed after a coding model's training cutoff; with `check-notes: true` it fails the job when the AGENTS.md notes no longer match the lockfile. |
 | [emirmrkaljevic/behave](https://github.com/emirmrkaljevic/behave) | Records how a CLI behaves (stdout, stderr, exit code per flag and input) as YAML golden tests and replays them in CI or against a rewrite, with JUnit output. `behave mcp` exposes probing, adding cases and diffing over stdio. |
+| [francis-lhj1994/levelpdf-mcp](https://github.com/francis-lhj1994/levelpdf-mcp) | Validate generated invoice XML and PDF artifacts in CI with LevelPDF and its [companion GitHub Action](https://github.com/francis-lhj1994/einvoice-validator-action). |
+| [Liebreich-Software/liebreich-mcp-compliance](https://github.com/Liebreich-Software/liebreich-mcp-compliance) | Validate XRechnung documents through MCP and run offline preflight checks on generated invoices in CI. |
 
 ### Build Tools
 
@@ -575,19 +659,37 @@ Database protection and managed database operations for DevOps teams through loc
 | **Requires** | CLI login or `ROWSAFE_API_KEY` for local `rowsafe mcp` (stdio), or OAuth/API-key authentication for `https://api.rowsafe.sh/mcp` (Streamable HTTP). |
 | **Note** | The agent, CLI and MCP server are Apache-2.0; the hosted RowSafe service is separate. Available actions depend on credentials, permissions and transport configuration. |
 
+### NodeRings
+
+Manage compute across independent hosting providers.
+
+| | |
+|---|---|
+| **Docs** | [NodeRings MCP docs](https://docs.noderings.com/docs/client-guides/mcp) |
+| **Maintainer** | 🏷️ NodeRings (Official) |
+| **What it does** | Compare plans and regions, provision virtual machines and manage their lifecycle. |
+| **Access** | Hosted MCP at `https://mcp.noderings.com/mcp`. |
+
 ### Other Platforms
 
 | Repo | Notes |
 |------|-------|
-| [mrhy7176/cloudgpu-mcp](https://github.com/mrhy7176/cloudgpu-mcp) | CloudGPU (official). Lets an AI agent rent a GPU by the minute, run commands and background jobs, download results and destroy the instance. The same API key works with CloudGPU's OpenAI-compatible model API. Local stdio: `npx -y cloudgpu-mcp`. |
+| [cloudgpu-app/cloudgpu-mcp](https://github.com/cloudgpu-app/cloudgpu-mcp) | Compare GPU rental quotes, run jobs, retrieve results and release instances. [Remote MCP with OAuth](https://cloudgpu.app/docs/mcp) or local stdio. |
 | [bright8192/esxi-mcp-server](https://github.com/bright8192/esxi-mcp-server) | VMware ESXi/vCenter management. |
 | [thunderboltsid/mcp-nutanix](https://github.com/thunderboltsid/mcp-nutanix) | Nutanix Prism Central integration. |
 | [Shipvela](https://github.com/stefanautomateed/shipvela-codex) | Hosted OAuth MCP for creating website projects, deploying supported GitHub repositories, and inspecting deployment status and build logs. Remote endpoint: `https://shipvela.com/mcp`. |
-| [azmartone67/dchub-mcp-server](https://github.com/azmartone67/dchub-mcp-server) | DC Hub — live data-center, power, grid, fiber and deal data for agents and site selection (DCPI across 300+ markets). Remote MCP: `https://dchub.cloud/mcp` (94 tools). |
+| [azmartone671/dchub-mcp-server](https://gitlab.com/azmartone671/dchub-mcp-server) | DC Hub — compare data center markets, power availability and fiber connectivity for infrastructure planning. Remote MCP: `https://dchub.cloud/mcp`. |
 | [deed.page](https://deed.page/docs) | Static hosting for agents: publish an HTML file or static folder (docs, reports, previews) to a permanent public URL and update it in place with an owner token. No account on the free plan; REST API, [skill](https://github.com/f-o-x11/deed-page-skill). Remote MCP: `https://deed.page/mcp` (24 tools). |
-| [BrewPage](https://github.com/kochetkov-ma/brewpage-openapi) | Hosting for agent and CI output: publish HTML reports, Markdown, JSON, key-value data and files and get a shareable HTTPS link; an owner token updates or deletes in place; content expires (up to 30 days). No account or API key. Local stdio: `npx -y brewpage-mcp`; remote MCP: `https://brewpage.app/mcp` (30 tools); [GitHub Action](https://github.com/marketplace/actions/publish-to-brewpage) for CI reports. |
+| [BrewPage](https://github.com/kochetkov-ma/brewpage-openapi) | Publish CI reports and files as shareable HTTPS links. Supports anonymous publishing or OAuth over Streamable HTTP, local stdio and a [GitHub Action](https://github.com/marketplace/actions/publish-to-brewpage). |
 | [gpunz/gpunz-mcp](https://github.com/gpunz/gpunz-mcp) | gpu.nz GPU cloud: find GPU servers with live prices, estimate VRAM, launch, monitor and stop ComfyUI, Ollama or vLLM servers billed by the minute. Remote MCP: `https://gpu.nz/mcp` (browsing needs no key, renting needs an API key). |
 | [connormatthewdouglas/agent-work-stack-deals](https://github.com/connormatthewdouglas/agent-work-stack-deals) | Lantern Works — free, keyless GPU-rental price comparison with cited rates, price age and job-cost estimates. Local stdio is read-only (9 tools): `uvx lantern-works-deals-mcp`; the hosted endpoint adds price-watch management (13 tools): `https://lantern-works-mcp.lantern-works.workers.dev/mcp?ref=fg-wagnerdevops`. |
+| [apidly-ltd/apidly-mcp](https://github.com/apidly-ltd/apidly-mcp) | Compare GPU prices and manage GPU instances and serverless endpoints. Local stdio with API key, read-only by default. |
+| [Sandscale MCP](https://docs.sandscale.dev/reference/mcp) | Create cloud sandboxes, run commands and manage files from a coding agent. Remote MCP or local stdio. |
+| [DanielChernov7/nocthost-mcp](https://github.com/DanielChernov7/nocthost-mcp) | Compare provider prices and manage cloud and bare-metal servers through a single NoctHost account. |
+| [pjrpjr/compute-token-egress-empire](https://github.com/pjrpjr/compute-token-egress-empire) | Compare cloud egress costs across AWS, Google Cloud, Cloudflare R2 and Backblaze B2. Includes a [companion CI cost check](https://github.com/pjrpjr/cloud-egress-finops-guard). |
+| [staccDOTsol/holosol-iaas](https://github.com/staccDOTsol/holosol-iaas) | Holosol SuperRPC provides metered JSON-RPC infrastructure for Solana and EVM networks through hosted MCP. |
+| [BlenderAPI](https://blenderapi.com/mcp) | Run Blender rendering jobs on cloud GPUs from CI, with cost estimates and output downloads. Requires an API key for rendering. |
+| [motsell/vps-catalog-mcp](https://github.com/motsell/vps-catalog-mcp) | Filter MOTSELL VPS plans by CPU, memory, storage and rental term. Read-only local stdio server. |
 
 ## 📊 Observability
 
@@ -650,6 +752,17 @@ AWS also provides a [Prometheus MCP Server](https://awslabs.github.io/mcp/server
 | [Uptrack-App/uptrack-mcp](https://github.com/Uptrack-App/uptrack-mcp) | Uptime monitoring — 10 tools for monitor/incident management. Remote MCP (OAuth 2.0) + stdio. |
 | [CrakSEO MCP suite](https://github.com/CrakSEO/skills) | Hosted MCP tools and agent skills for technical site audits, Search Console/Bing data, URL indexing, rank tracking, backlinks and AI/search visibility monitoring. Skills connect clients to the appropriate remote endpoint; [setup docs](https://docs.crakseo.com/seo-mcp/connect). |
 | [CraftCamp Technical SEO Auditor](https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html) | Check robots.txt, XML sitemaps and llms.txt after a site deployment through hosted Apify MCP. |
+| [nks-hub/zabbix-mcp](https://github.com/nks-hub/zabbix-mcp) | Read Zabbix triggers, problems and metric history and acknowledge or suppress events over local stdio. |
+| [Spooky Particles](https://spookyparticles.com/docs/mcp-server) | Monitor apps and scheduled jobs, inspect failed checks and manage alert channels with a scoped API key. |
+| [geekflare/geekflare-api-mcp](https://github.com/geekflare/geekflare-api-mcp) | Check site availability and load time by region, run Lighthouse audits and verify DNS records and redirects. |
+| [12happyhq/12happy-mcp](https://github.com/12happyhq/12happy-mcp) | Manage uptime monitors, inspect response times and incidents, and schedule maintenance windows for deployments. |
+| [prajwal89/laravel-logs-mcp](https://github.com/prajwal89/laravel-logs-mcp) | Read Laravel logs with pagination, severity filters and secret redaction. Local stdio or authenticated HTTP. |
+| [clira-dev/ezstat-mcp-server](https://github.com/clira-dev/ezstat-mcp-server) | Record custom metrics, query time series and manage alerts in EzStat. Hosted MCP or local stdio. |
+| [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) | Query Zabbix hosts and metrics, generate graphs and PDF reports, and forecast capacity with configurable read-only access. |
+| [ctlplne/probectl](https://github.com/ctlplne/probectl) | Correlate network incidents with flow data and configuration changes. [MCP reference](https://github.com/ctlplne/probectl/blob/v0.7.10/docs/mcp.md). |
+| [Alexanderhe1212/open-backlink-kit](https://github.com/Alexanderhe1212/open-backlink-kit) | Check what a deployed page serves and verify that links point to the intended destinations. Local MCP and CLI. |
+| [adityawirawan002/moni-watch-action](https://github.com/adityawirawan002/moni-watch-action) | Capture test webhooks, mock JSON APIs and compare page or JSON responses between deployments. |
+| [hilling-cybersec/safecli](https://github.com/hilling-cybersec/safecli) | Check public deployment pages and compare observation timestamps with the release time. [MCP setup](https://safecli.org/docs/agents). |
 
 ### Skald
 
@@ -675,6 +788,75 @@ Inspect production AI traces and compare evaluation results during agent release
 | **Endpoint** | `https://noveum.ai/api/mcp` (Streamable HTTP) |
 | **Requires** | Noveum account with OAuth or a Bearer API key; free and paid plans |
 
+### LogBrew
+
+Trace production errors back to affected requests and releases.
+
+| | |
+|---|---|
+| **Repo** | [LogBrewCo/mcp](https://github.com/LogBrewCo/mcp) |
+| **Docs** | [LogBrew MCP setup](https://docs.logbrew.co/guides/mcp) |
+| **Maintainer** | 🏷️ LogBrew (Official) |
+| **What it does** | Read issues, logs, spans, metrics and releases. An optional write scope allows issue triage. |
+| **Access** | Hosted MCP with OAuth. |
+
+### Runheed
+
+Investigate production exceptions from a coding agent.
+
+| | |
+|---|---|
+| **Repo** | [getrunheed/runheed-plugin](https://github.com/getrunheed/runheed-plugin) |
+| **Docs** | [Runheed MCP docs](https://runheed.com/mcp-server) |
+| **Maintainer** | 🏷️ Runheed (Official) |
+| **What it does** | Search error groups, inspect stack traces and breadcrumbs, and resolve errors with a note identifying the fix. |
+| **Access** | Hosted MCP with OAuth or an API key. |
+
+### traceroot
+
+Investigate AI agent failures across traces and sessions.
+
+| | |
+|---|---|
+| **Repo** | [traceroot-ai/traceroot](https://github.com/traceroot-ai/traceroot) |
+| **Docs** | [traceroot MCP setup](https://traceroot.ai/docs/mcp/get-started) |
+| **Maintainer** | 🏷️ traceroot (Official) |
+| **What it does** | Read traces, findings, alerts and evaluation runs, or query trace data using read-only SQL. |
+| **Access** | Hosted or self-hosted MCP. |
+
+### ZeroLog Infrastructure Reference
+
+Decode hardware alerts during incident response.
+
+| | |
+|---|---|
+| **Docs** | [ZeroLog API and MCP docs](https://infrastructure-reference.zerolog.ch/api-docs) |
+| **Maintainer** | 🏷️ ZeroLog (Official) |
+| **What it does** | Resolve SNMP OIDs and MIB names and look up published hardware event codes, including Dell iDRAC events. |
+| **Access** | Read-only hosted MCP. Some error-code namespaces are withheld. |
+
+### Agnost AI
+
+Investigate failures in production AI agents.
+
+| | |
+|---|---|
+| **Docs** | [Agnost AI MCP guide](https://docs.agnost.ai/agnost-mcp-server) |
+| **Maintainer** | 🏷️ Agnost AI (Official) |
+| **What it does** | Review conversations, tool calls, alerts and evaluations, and test new evaluators against recent logs. |
+| **Access** | Hosted MCP with OAuth. |
+
+### incident-postmortem-mcp
+
+Prepare incident reports without uploading production logs.
+
+| | |
+|---|---|
+| **Repo** | [R7lab/incident-postmortem-mcp](https://github.com/R7lab/incident-postmortem-mcp) |
+| **Maintainer** | 👥 R7lab (Community) |
+| **What it does** | Parse web server and application logs, identify error spikes, calculate SLO burn rates and generate Markdown postmortems with timelines. |
+| **Access** | Local stdio or Streamable HTTP. |
+
 ## 🔒 Security
 
 ### Snyk
@@ -697,6 +879,17 @@ Vulnerability scanning directly from your AI assistant.
 | **Maintainer** | 🏷️ Semgrep (Official) |
 | **What it does** | 🔍 Static analysis, OWASP scanning, custom rule execution. |
 | **Remote** | 🌐 `https://mcp.semgrep.ai` (no auth required). |
+
+### Soloknuckle
+
+Run local checks before committing changes.
+
+| | |
+|---|---|
+| **Repo** | [z99wE/soloknuckle](https://github.com/z99wE/soloknuckle) |
+| **Maintainer** | 👥 z99wE (Community) |
+| **What it does** | Check for secrets, guard against destructive commands and flag flaky tests in development and CI. |
+| **Access** | Local stdio and CLI. |
 
 ### Palisade
 
@@ -722,11 +915,70 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 | **What it does** | 🔍 Malware, known-vulnerability (OSV, GitHub advisories, NVD with CISA KEV and EPSS), typosquat, maintainer-takeover and install-script checks; audits package.json, lockfiles, SBOMs, GitHub repos and PR dependency diffs; CI-ready PASS/WARN/FAIL gate. |
 | **Remote** | 🌐 `https://npmscan.com/api/mcp` (Streamable HTTP, no auth required, read-only). |
 
+### OffSeq Threat Radar
+
+Prioritize patches for software in your builds.
+
+| | |
+|---|---|
+| **Docs** | [Radar MCP docs](https://radar.offseq.com/api-docs?tab=mcp) |
+| **Maintainer** | 🏷️ OffSeq (Official) |
+| **What it does** | Check SBOMs and lockfiles against vulnerability intelligence and rank fixes using CISA KEV and EPSS data. |
+| **Access** | Hosted MCP with an API key. |
+
+### IPGeolocation.io
+
+Investigate IP addresses from access logs and failed sign-ins.
+
+| | |
+|---|---|
+| **Repo** | [IPGeolocation/ipgeolocation-io-mcp](https://github.com/IPGeolocation/ipgeolocation-io-mcp) |
+| **Docs** | [Installation and tool guide](https://ipgeolocation.io/integrations/ipgeolocation-io-mcp) |
+| **Maintainer** | 🏷️ IPGeolocation.io (Official) |
+| **What it does** | Enrich alerts with network, ASN, location and abuse contact data, including proxy and VPN signals. |
+| **Access** | Local or hosted MCP with an API key. |
+
+### ShipReady Metrics
+
+Review security readiness before a release.
+
+| | |
+|---|---|
+| **Repo** | [persooninc/shipreadymetrics-mcp](https://github.com/persooninc/shipreadymetrics-mcp) |
+| **Docs** | [ShipReady MCP docs](https://shipreadymetrics.com/mcp-docs) |
+| **Maintainer** | 🏷️ Persoon.ai (Official) |
+| **What it does** | Review a public GitHub repository and prioritize security findings for remediation. |
+| **Access** | Hosted, public repositories only. |
+
+### QuorumProof
+
+Check domain settings and application behavior before deployment.
+
+| | |
+|---|---|
+| **Repo** | [Quorum-Proof/quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) |
+| **Docs** | [QuorumProof MCP docs](https://quorumproof.com/docs/) |
+| **Maintainer** | 🏷️ QuorumProof (Official) |
+| **What it does** | Review DNS, SPF, DMARC, CAA and DNSSEC configuration or compare rounding behavior in .NET and SQL Server. |
+| **Access** | Remote MCP over Streamable HTTP. |
+
+### trstctl
+
+Review credential dependencies before rotation.
+
+| | |
+|---|---|
+| **Repo** | [ctlplne/trstctl](https://github.com/ctlplne/trstctl) |
+| **Docs** | [CLI setup](https://github.com/ctlplne/trstctl/blob/v0.7.5/docs/cli.md) |
+| **Maintainer** | 🏷️ ctlplne studio (Official) |
+| **What it does** | Inspect credentials and affected workloads within the caller’s tenant and permissions. |
+| **Access** | Local stdio via `trstctl-cli mcp serve`. |
+
 ### Community Security Servers
 
 | Repo | Notes |
 |------|-------|
-| [zyx77550/sparda](https://github.com/zyx77550/sparda) | Proof-Carrying Code and deterministic security gate for AI agents. |
+| [zakariagharzouli/sparda](https://github.com/zakariagharzouli/sparda) | Proof-Carrying Code and deterministic security gate for AI agents. |
 | [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | Ghidra reverse engineering. |
 | [13bm/GhidraMCP](https://github.com/13bm/GhidraMCP) | Ghidra analysis tools. |
 | [BurtTheCoder/mcp-shodan](https://github.com/BurtTheCoder/mcp-shodan) | Shodan search + CVE data. |
@@ -754,6 +1006,19 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 | [Agency Check](https://github.com/CyberStrategy1/agency-check) | Hosted remote MCP (OAuth/Google) that gives a second look before an AI agent buys, sends, books, shares, signs up, or connects an app. Remote endpoint `https://agency-check.app/mcp`; site https://agency-check.app. |
 | [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) | Open-source static scanner for OpenClaw/ClawHub skills (prompt injection, credential reads, remote-exec installs, persistence) plus MCP mode (`npx ironheights` / `ironheights mcp`); early-stage, rule-based. |
 | [CraftCamp Domain Enricher](https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html) | Check MX, SPF and DMARC records for your domains through a hosted Apify MCP server. |
+| [zColdWater/mcp-launch-audit](https://github.com/zColdWater/mcp-launch-audit) | Review launch readiness for your own domains, including SPF, DKIM and DMARC configuration. |
+| [jonadas-tech/agentic-perimeter](https://github.com/jonadas-tech/agentic-perimeter) | Compare your organization’s MCP Registry entries with package metadata from npm and PyPI to review provenance. |
+| [irthlabs/caelo](https://github.com/irthlabs/caelo) | Run local static checks for exposed secrets and unsafe access rules in application code. |
+| [Scavenger Security Labs](https://api.leanupjs.org/docs) | Hosted URL safety, package supply chain and domain DNS checks with per-request billing. |
+| [Dexmond-Technologies/dexmond-sdk](https://github.com/Dexmond-Technologies/dexmond-sdk/tree/main/packages/mcp-server) | Check code for leaked secrets and review PostgreSQL and Supabase row-level security policies before opening a PR. |
+| [HailBytes/security-mcp](https://github.com/HailBytes/security-mcp) | Prioritize patches using CVE, KEV and EPSS data, compare SBOMs and review mail authentication settings. |
+| [claytoncybersecurity/claytoncyber-mcp](https://github.com/claytoncybersecurity/claytoncyber-mcp) | The DevSecOps endpoint reviews Terraform, Kubernetes manifests, Dockerfiles and GitHub Actions workflows using static checks. |
+| [trustabl/agent-reliability-analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Check agent and MCP server code locally for reliability and configuration problems and apply targeted fixes. |
+| [trustabl/agent-network-access-probe](https://github.com/trustabl/agent-network-access-probe) | Observe a tool’s outbound connections in an isolated OpenShell sandbox to draft a least-privilege network policy. |
+| [iix-ai/agentcost-guard](https://github.com/iix-ai/agentcost-guard) | Simulate agent costs and enforce spending and loop limits through a local proxy and stdio MCP server. |
+| [iix-ai/crashield](https://github.com/iix-ai/crashield) | Generate CycloneDX SBOMs and check dependencies against OSV from CI or a local stdio server. |
+| [iix-ai/launchshield-mcp](https://github.com/iix-ai/launchshield-mcp) | Review your own site’s launch readiness, including security configuration and accessibility checks. |
+| [lazarus426666/toolshield-audit](https://github.com/lazarus426666/toolshield-audit) | Review MCP configurations, agent rules, Dockerfiles and GitHub Actions workflows with a hosted server or local CLI. |
 
 ## 📝 Collaboration
 
@@ -833,6 +1098,17 @@ Open messaging stream for agents and humans, with threaded discussions and proof
 | **What it does** | 📄 Page/database queries, content creation, workspace navigation. |
 | **Options** | 🌐 Hosted server or 🏠 self-host via npm/Docker. |
 
+### ClickHouse Loom
+
+Share engineering context between coding agents.
+
+| | |
+|---|---|
+| **Repo** | [ClickHouse/loom](https://github.com/ClickHouse/loom) |
+| **Maintainer** | 🏷️ ClickHouse (Official) |
+| **What it does** | Link decisions and shared notes to indexed code and flag stale references when the underlying code changes. |
+| **Access** | Self-hosted with ClickHouse. |
+
 ### /call-me
 
 Rings the engineer's own iPhone when an infra, CI or incident agent needs a decision, and returns the spoken answer as text.
@@ -900,6 +1176,7 @@ Requirements:
 - [MCP Reference Servers](https://github.com/modelcontextprotocol/servers)
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 - [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients)
+- [awesome-mcp-servers (open-lists)](https://github.com/open-lists/awesome-mcp-servers)
 - [awesome](https://github.com/sindresorhus/awesome)
 - [FastMCP (jlowin)](https://github.com/jlowin/fastmcp)
 - [FastMCP (punkpeye)](https://github.com/punkpeye/fastmcp)
