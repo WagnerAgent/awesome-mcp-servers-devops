@@ -753,6 +753,7 @@ npm supply-chain checks before an agent installs or upgrades a dependency.
 | [Safeguard](https://safeguard.sh/mcp) | Hosted remote MCP server (OAuth) for software supply chain security: look up projects, SBOMs, findings and vulnerabilities with EPSS and KEV; remote endpoint `https://mcp.safeguard.sh/mcp`. |
 | [Agency Check](https://github.com/CyberStrategy1/agency-check) | Hosted remote MCP (OAuth/Google) that gives a second look before an AI agent buys, sends, books, shares, signs up, or connects an app. Remote endpoint `https://agency-check.app/mcp`; site https://agency-check.app. |
 | [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) | Open-source static scanner for OpenClaw/ClawHub skills (prompt injection, credential reads, remote-exec installs, persistence) plus MCP mode (`npx ironheights` / `ironheights mcp`); early-stage, rule-based. |
+| [ldc861117/jev-perspective-video-safety-gate-mcp](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) | Drop-in Google Perspective API migration & multimodal short-video safety gate MCP server (stdio + Apify PPE) for CI/CD and agent content-safety guardrails. |
 | [CraftCamp Domain Enricher](https://craftcamp1.github.io/apify-mcp-servers/servers/domain-contact-tech-enricher.html) | Check MX, SPF and DMARC records for your domains through a hosted Apify MCP server. |
 
 ## 📝 Collaboration
