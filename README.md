@@ -321,6 +321,12 @@ Tools for executing commands or interacting with local environments safely.
 | [seifip/kilobat-cli](https://github.com/seifip/kilobat-cli) | Local macOS network diagnostics MCP for Wi‑Fi, DNS, VPN, routes, host/API connectivity and app traffic. Run `kilobat mcp` over stdio; requires macOS 14+ (the separate desktop app is optional and proprietary). |
 | [getremcp/remcp](https://github.com/getremcp/remcp) | OAuth-protected remote MCP for computers explicitly paired by their owner. Supports file operations, terminal commands, process diagnostics, Chromium and native desktop automation; tools can change device state. Hosted endpoint `https://remcp.site/mcp`, public npm client `@remcp/remcp`. |
 | [Nova Terminal Command (CIVAI)](https://github.com/civai-technologies/terminal-command-agent-mcp-by-nova-civai) | Hosted remote MCP (Streamable HTTP) to run shell commands; Nova account required. |
+| [Shellway](https://getshellway.com/connect/) | Manage files and run commands on your own paired computers through a hosted server. Supports read-only access and folder restrictions. |
+| [ACCSCI/Tarmac](https://github.com/ACCSCI/Tarmac) | Inspect a fleet of devices, deploy services, read logs and schedule tasks through a self-hosted control plane. |
+| [nks-hub/remote-cmd](https://github.com/nks-hub/remote-cmd) | Self-hosted relay for running administrative tasks and transferring files on your own Windows, Linux and macOS machines. |
+| [shareefsakk2/shellleap](https://github.com/shareefsakk2/shellleap) | Use saved SSH and SFTP connections from a local MCP server with per-agent permissions and optional approvals. |
+| [cqkking/gemini-wsl-mcp](https://github.com/cqkking/gemini-wsl-mcp) | Connect MCP clients to your WSL2, Linux and OpenWrt systems through Tailscale SSH with configurable command allowlists. |
+| [Undertone0809/Cublet](https://github.com/Undertone0809/Cublet) | Inspect macOS disk usage and reclaim rebuildable Xcode, Docker and Homebrew caches with confirmation. [MCP setup](https://cublet.cc/mcp-disk-cleaner/). |
 
 ## 🌐 Browser Automation
 
@@ -650,6 +656,7 @@ AWS also provides a [Prometheus MCP Server](https://awslabs.github.io/mcp/server
 | [Uptrack-App/uptrack-mcp](https://github.com/Uptrack-App/uptrack-mcp) | Uptime monitoring — 10 tools for monitor/incident management. Remote MCP (OAuth 2.0) + stdio. |
 | [CrakSEO MCP suite](https://github.com/CrakSEO/skills) | Hosted MCP tools and agent skills for technical site audits, Search Console/Bing data, URL indexing, rank tracking, backlinks and AI/search visibility monitoring. Skills connect clients to the appropriate remote endpoint; [setup docs](https://docs.crakseo.com/seo-mcp/connect). |
 | [CraftCamp Technical SEO Auditor](https://craftcamp1.github.io/apify-mcp-servers/servers/seo-llms-auditor.html) | Check robots.txt, XML sitemaps and llms.txt after a site deployment through hosted Apify MCP. |
+| [nks-hub/zabbix-mcp](https://github.com/nks-hub/zabbix-mcp) | Read Zabbix triggers, problems and metric history and acknowledge or suppress events over local stdio. |
 
 ### Skald
 
