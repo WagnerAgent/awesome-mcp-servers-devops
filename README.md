@@ -143,6 +143,17 @@ Secrets management via MCP.
 | **What it does** | Mount management, KV operations, secrets access. |
 | **Status** | 🧪 Beta — ⚠️ secrets exposure requires trusted clients. |
 
+### Resync
+
+Manage application secrets across projects and environments.
+
+| | |
+|---|---|
+| **Docs** | [Resync MCP guide](https://resyncsecrets.com/mcp) |
+| **Maintainer** | 🏷️ Devino (Official) |
+| **What it does** | List key names and preview changes before setting or deleting keys. Reading secret values is disabled by default and requires an organization owner to enable it. |
+| **Access** | Hosted MCP with OAuth. |
+
 ### Pulumi
 
 | | |
@@ -749,6 +760,9 @@ AWS also provides a [Prometheus MCP Server](https://awslabs.github.io/mcp/server
 | [clira-dev/ezstat-mcp-server](https://github.com/clira-dev/ezstat-mcp-server) | Record custom metrics, query time series and manage alerts in EzStat. Hosted MCP or local stdio. |
 | [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) | Query Zabbix hosts and metrics, generate graphs and PDF reports, and forecast capacity with configurable read-only access. |
 | [ctlplne/probectl](https://github.com/ctlplne/probectl) | Correlate network incidents with flow data and configuration changes. [MCP reference](https://github.com/ctlplne/probectl/blob/v0.7.10/docs/mcp.md). |
+| [Alexanderhe1212/open-backlink-kit](https://github.com/Alexanderhe1212/open-backlink-kit) | Check what a deployed page serves and verify that links point to the intended destinations. Local MCP and CLI. |
+| [adityawirawan002/moni-watch-action](https://github.com/adityawirawan002/moni-watch-action) | Capture test webhooks, mock JSON APIs and compare page or JSON responses between deployments. |
+| [hilling-cybersec/safecli](https://github.com/hilling-cybersec/safecli) | Check public deployment pages and compare observation timestamps with the release time. [MCP setup](https://safecli.org/docs/agents). |
 
 ### Skald
 
