@@ -1013,6 +1013,12 @@ Review credential dependencies before rotation.
 | [Dexmond-Technologies/dexmond-sdk](https://github.com/Dexmond-Technologies/dexmond-sdk/tree/main/packages/mcp-server) | Check code for leaked secrets and review PostgreSQL and Supabase row-level security policies before opening a PR. |
 | [HailBytes/security-mcp](https://github.com/HailBytes/security-mcp) | Prioritize patches using CVE, KEV and EPSS data, compare SBOMs and review mail authentication settings. |
 | [claytoncybersecurity/claytoncyber-mcp](https://github.com/claytoncybersecurity/claytoncyber-mcp) | The DevSecOps endpoint reviews Terraform, Kubernetes manifests, Dockerfiles and GitHub Actions workflows using static checks. |
+| [trustabl/agent-reliability-analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Check agent and MCP server code locally for reliability and configuration problems and apply targeted fixes. |
+| [trustabl/agent-network-access-probe](https://github.com/trustabl/agent-network-access-probe) | Observe a tool’s outbound connections in an isolated OpenShell sandbox to draft a least-privilege network policy. |
+| [iix-ai/agentcost-guard](https://github.com/iix-ai/agentcost-guard) | Simulate agent costs and enforce spending and loop limits through a local proxy and stdio MCP server. |
+| [iix-ai/crashield](https://github.com/iix-ai/crashield) | Generate CycloneDX SBOMs and check dependencies against OSV from CI or a local stdio server. |
+| [iix-ai/launchshield-mcp](https://github.com/iix-ai/launchshield-mcp) | Review your own site’s launch readiness, including security configuration and accessibility checks. |
+| [lazarus426666/toolshield-audit](https://github.com/lazarus426666/toolshield-audit) | Review MCP configurations, agent rules, Dockerfiles and GitHub Actions workflows with a hosted server or local CLI. |
 
 ## 📝 Collaboration
 
