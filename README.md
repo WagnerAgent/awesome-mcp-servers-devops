@@ -348,6 +348,8 @@ Tools for executing commands or interacting with local environments safely.
 | [autonomous-testing/wopee-mcp](https://www.npmjs.com/package/wopee-mcp) | AI testing agents for web apps — dispatch test runs, analysis crawls, and AI agent tests, fetch artifacts and project status. |
 | [vostride/agent-qa](https://github.com/vostride/agent-qa) | Natural-language web and mobile regression testing through MCP with persistent memory and self-healing execution. |
 | [SergiuPogor/CurlShot](https://github.com/SergiuPogor/CurlShot) | Hosted remote MCP server for CurlShot: agents screenshot any URL as PNG, JPEG, WebP or PDF on desktop or mobile devices, e.g. to check a deploy. |
+| [DO-SAY-GO/gripui](https://github.com/DO-SAY-GO/gripui) | Check a deployment in your own Chrome or Firefox session with structured page snapshots and human handoff for sign-in. Commercial license. |
+| [joenayer/computer-use-mini](https://github.com/joenayer/computer-use-mini) | Local browser and desktop automation for Chrome, with shell and file access. Supports HTTP and stdio. |
 
 ## ⚙️ Code Execution
 
@@ -358,6 +360,7 @@ Tools for executing commands or interacting with local environments safely.
 | [alfonsograziano/node-code-sandbox-mcp](https://github.com/alfonsograziano/node-code-sandbox-mcp) | Node.js Docker sandbox. |
 | [ckanthony/openapi-mcp](https://github.com/ckanthony/openapi-mcp) | Access APIs from OpenAPI specs. |
 | [Nova Code Interpreter (CIVAI)](https://github.com/civai-technologies/code-interpreter-agent-mcp-by-nova-civai) | Hosted remote MCP (Streamable HTTP) sandbox for code execution; Nova account required. |
+| [kosa8 Cloud MCP](https://docs.kosa8.com/guides/cloud-mcp/) | Run code in hosted microVM sandboxes with file access, snapshots, preview URLs and egress controls. Requires a kosa8 account. |
 
 ## 🤖 Coding Agents
 
@@ -379,6 +382,9 @@ Tools for executing commands or interacting with local environments safely.
 | [HendryAvila/Hoofy](https://github.com/HendryAvila/Hoofy) | Spec-driven dev companion with persistent memory, adaptive change pipeline, and Clarity Gate. 32 tools, single Go binary. |
 | [maxbaluev/accreted-intelligence](https://github.com/maxbaluev/accreted-intelligence) | Local-first Work Model MCP server for coding agents: scored memory plus outcome-credited actions through `acc_retrieve` and `acc_act`, with `acc.db` kept on the user's machine. |
 | [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Records a coding-agent session’s provider traffic — prompts, tool calls, responses — to a local trace and replays the run offline; exposes the trace library over MCP (`orca mcp`). |
+| [phnx-labs/rush-mcp](https://github.com/phnx-labs/rush-mcp) | Delegate failing CI investigations, test fixes and pull request reviews to a hosted coding agent. Requires a Rush account. |
+| [zorizavod/agent-team-mcp](https://github.com/zorizavod/agent-team-mcp) | Generate local coding agent playbooks for PR reviews, production error monitoring and release notes. |
+| [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | Coordinate multiple coding agents in shared rooms for diff reviews, PR discussions and proposal voting. |
 
 
 ## 🔗 Aggregators
