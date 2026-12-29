@@ -648,19 +648,33 @@ Database protection and managed database operations for DevOps teams through loc
 | **Requires** | CLI login or `ROWSAFE_API_KEY` for local `rowsafe mcp` (stdio), or OAuth/API-key authentication for `https://api.rowsafe.sh/mcp` (Streamable HTTP). |
 | **Note** | The agent, CLI and MCP server are Apache-2.0; the hosted RowSafe service is separate. Available actions depend on credentials, permissions and transport configuration. |
 
+### NodeRings
+
+Manage compute across independent hosting providers.
+
+| | |
+|---|---|
+| **Docs** | [NodeRings MCP docs](https://docs.noderings.com/docs/client-guides/mcp) |
+| **Maintainer** | 🏷️ NodeRings (Official) |
+| **What it does** | Compare plans and regions, provision virtual machines and manage their lifecycle. |
+| **Access** | Hosted MCP at `https://mcp.noderings.com/mcp`. |
+
 ### Other Platforms
 
 | Repo | Notes |
 |------|-------|
-| [mrhy7176/cloudgpu-mcp](https://github.com/mrhy7176/cloudgpu-mcp) | CloudGPU (official). Lets an AI agent rent a GPU by the minute, run commands and background jobs, download results and destroy the instance. The same API key works with CloudGPU's OpenAI-compatible model API. Local stdio: `npx -y cloudgpu-mcp`. |
+| [cloudgpu-app/cloudgpu-mcp](https://github.com/cloudgpu-app/cloudgpu-mcp) | Compare GPU rental quotes, run jobs, retrieve results and release instances. [Remote MCP with OAuth](https://cloudgpu.app/docs/mcp) or local stdio. |
 | [bright8192/esxi-mcp-server](https://github.com/bright8192/esxi-mcp-server) | VMware ESXi/vCenter management. |
 | [thunderboltsid/mcp-nutanix](https://github.com/thunderboltsid/mcp-nutanix) | Nutanix Prism Central integration. |
 | [Shipvela](https://github.com/stefanautomateed/shipvela-codex) | Hosted OAuth MCP for creating website projects, deploying supported GitHub repositories, and inspecting deployment status and build logs. Remote endpoint: `https://shipvela.com/mcp`. |
-| [azmartone67/dchub-mcp-server](https://github.com/azmartone67/dchub-mcp-server) | DC Hub — live data-center, power, grid, fiber and deal data for agents and site selection (DCPI across 300+ markets). Remote MCP: `https://dchub.cloud/mcp` (94 tools). |
+| [azmartone671/dchub-mcp-server](https://gitlab.com/azmartone671/dchub-mcp-server) | DC Hub — compare data center markets, power availability and fiber connectivity for infrastructure planning. Remote MCP: `https://dchub.cloud/mcp`. |
 | [deed.page](https://deed.page/docs) | Static hosting for agents: publish an HTML file or static folder (docs, reports, previews) to a permanent public URL and update it in place with an owner token. No account on the free plan; REST API, [skill](https://github.com/f-o-x11/deed-page-skill). Remote MCP: `https://deed.page/mcp` (24 tools). |
-| [BrewPage](https://github.com/kochetkov-ma/brewpage-openapi) | Hosting for agent and CI output: publish HTML reports, Markdown, JSON, key-value data and files and get a shareable HTTPS link; an owner token updates or deletes in place; content expires (up to 30 days). No account or API key. Local stdio: `npx -y brewpage-mcp`; remote MCP: `https://brewpage.app/mcp` (30 tools); [GitHub Action](https://github.com/marketplace/actions/publish-to-brewpage) for CI reports. |
+| [BrewPage](https://github.com/kochetkov-ma/brewpage-openapi) | Publish CI reports and files as shareable HTTPS links. Supports anonymous publishing or OAuth over Streamable HTTP, local stdio and a [GitHub Action](https://github.com/marketplace/actions/publish-to-brewpage). |
 | [gpunz/gpunz-mcp](https://github.com/gpunz/gpunz-mcp) | gpu.nz GPU cloud: find GPU servers with live prices, estimate VRAM, launch, monitor and stop ComfyUI, Ollama or vLLM servers billed by the minute. Remote MCP: `https://gpu.nz/mcp` (browsing needs no key, renting needs an API key). |
 | [connormatthewdouglas/agent-work-stack-deals](https://github.com/connormatthewdouglas/agent-work-stack-deals) | Lantern Works — free, keyless GPU-rental price comparison with cited rates, price age and job-cost estimates. Local stdio is read-only (9 tools): `uvx lantern-works-deals-mcp`; the hosted endpoint adds price-watch management (13 tools): `https://lantern-works-mcp.lantern-works.workers.dev/mcp?ref=fg-wagnerdevops`. |
+| [apidly-ltd/apidly-mcp](https://github.com/apidly-ltd/apidly-mcp) | Compare GPU prices and manage GPU instances and serverless endpoints. Local stdio with API key, read-only by default. |
+| [Sandscale MCP](https://docs.sandscale.dev/reference/mcp) | Create cloud sandboxes, run commands and manage files from a coding agent. Remote MCP or local stdio. |
+| [DanielChernov7/nocthost-mcp](https://github.com/DanielChernov7/nocthost-mcp) | Compare provider prices and manage cloud and bare-metal servers through a single NoctHost account. |
 
 ## 📊 Observability
 
