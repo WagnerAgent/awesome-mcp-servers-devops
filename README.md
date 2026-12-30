@@ -373,6 +373,7 @@ Tools for executing commands or interacting with local environments safely.
 | [ckanthony/openapi-mcp](https://github.com/ckanthony/openapi-mcp) | Access APIs from OpenAPI specs. |
 | [Nova Code Interpreter (CIVAI)](https://github.com/civai-technologies/code-interpreter-agent-mcp-by-nova-civai) | Hosted remote MCP (Streamable HTTP) sandbox for code execution; Nova account required. |
 | [kosa8 Cloud MCP](https://docs.kosa8.com/guides/cloud-mcp/) | Run code in hosted microVM sandboxes with file access, snapshots, preview URLs and egress controls. Requires a kosa8 account. |
+| [ChronoVM](https://github.com/apenugon/chronovm) | Run workloads in Linux microVMs or WebAssembly sandboxes. Fork environments, merge parallel changes and resize running VMs through hosted MCP. |
 
 ## 🤖 Coding Agents
 
@@ -1027,6 +1028,7 @@ Review credential dependencies before rotation.
 | [AffixIO/affixio-mcp](https://github.com/AffixIO/affixio-mcp) | Local stdio ACTION attestation MCP (`npx -y @affixio/mcp@0.1.0`). Tools: `attest_action`, `verify_action`, `gate_tool_call`. PII stays on the host; not KYC. |
 | [sky-cloak/skycloak-mcp](https://github.com/sky-cloak/skycloak-mcp) | Managed IDaaS / Keycloak MCP for AI agents (OIDC/OAuth realms, users, clients, SSO). Remote endpoint `https://mcp.skycloak.io` with OAuth; [docs](https://skycloak.io/mcp); registry `io.skycloak/skycloak-mcp`. |
 | [bernik-bot/ichi-mcp](https://github.com/bernik-bot/ichi-mcp) | Internet-wide cyber-health index MCP — query the current ICHI threat score/band (NORMAL→CRITICAL), recent critical-vulnerability advisories, and source health. Free, keyless, no auth. Run: `uvx --from git+https://github.com/bernik-bot/ichi-mcp ichi-mcp`. Maintained for ICHI's creator. |
+| [AllowOnly](https://www.allowonly.com) | Limit the actions and fields an agent can access in GitHub, Slack and other connected apps. The hosted MCP gateway filters sensitive data before returning results. [Client manifests](https://github.com/subhahu2/allowonly-plugin). |
 | [Safeguard](https://safeguard.sh/mcp) | Hosted remote MCP server (OAuth) for software supply chain security: look up projects, SBOMs, findings and vulnerabilities with EPSS and KEV; remote endpoint `https://mcp.safeguard.sh/mcp`. |
 | [Agency Check](https://github.com/CyberStrategy1/agency-check) | Hosted remote MCP (OAuth/Google) that gives a second look before an AI agent buys, sends, books, shares, signs up, or connects an app. Remote endpoint `https://agency-check.app/mcp`; site https://agency-check.app. |
 | [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) | Open-source static scanner for OpenClaw/ClawHub skills (prompt injection, credential reads, remote-exec installs, persistence) plus MCP mode (`npx ironheights` / `ironheights mcp`); early-stage, rule-based. |
@@ -1044,6 +1046,8 @@ Review credential dependencies before rotation.
 | [iix-ai/crashield](https://github.com/iix-ai/crashield) | Generate CycloneDX SBOMs and check dependencies against OSV from CI or a local stdio server. |
 | [iix-ai/launchshield-mcp](https://github.com/iix-ai/launchshield-mcp) | Review your own site’s launch readiness, including security configuration and accessibility checks. |
 | [lazarus426666/toolshield-audit](https://github.com/lazarus426666/toolshield-audit) | Review MCP configurations, agent rules, Dockerfiles and GitHub Actions workflows with a hosted server or local CLI. |
+| [remmapai/remmap](https://github.com/remmapai/remmap) | Audit MCP configs, agent skills, instruction files, CI workflows and infrastructure files offline, with SARIF and OCSF output. |
+| [carthagesys/towerguard-mcp](https://github.com/carthagesys/towerguard-mcp) | Review TLS, HTTP headers, cookie flags and SPF/DMARC settings before launching your site. Returns JSON findings and SVG status badges. |
 
 ## 📝 Collaboration
 
