@@ -481,6 +481,18 @@ Self-healing GitHub Actions runners with an official remote MCP server for codin
 | **What it does** | Failure bundles (root cause, failing file, scrubbed logs) for runs self-heal could not fix, run status, log tails, workflow dispatch, one-off commands on fresh ephemeral runners. |
 | **Transports** | 📡 HTTP stream, remote only: `https://latchkey.dev/mcp` with a bearer API key. |
 
+### Zipline
+
+Official remote MCP server for GitHub Actions jobs on Zipline's hosted Linux runners.
+
+| | |
+|---|---|
+| **Docs** | [Zipline MCP docs](https://zipline.fast/docs/mcp) |
+| **Maintainer** | 🏷️ Zipline (Official) |
+| **What it does** | Run lists, job logs, reruns, cancelling runs, costs, Actions caches. |
+| **Requires** | ⚠️ A Zipline account, sign-in with GitHub. |
+| **Transports** | 📡 HTTP stream, remote only: `https://zipline.fast/mcp` with OAuth. |
+
 ### Codemagic (Mobile CI/CD)
 
 | | |
