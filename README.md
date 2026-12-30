@@ -373,6 +373,7 @@ Tools for executing commands or interacting with local environments safely.
 | [ckanthony/openapi-mcp](https://github.com/ckanthony/openapi-mcp) | Access APIs from OpenAPI specs. |
 | [Nova Code Interpreter (CIVAI)](https://github.com/civai-technologies/code-interpreter-agent-mcp-by-nova-civai) | Hosted remote MCP (Streamable HTTP) sandbox for code execution; Nova account required. |
 | [kosa8 Cloud MCP](https://docs.kosa8.com/guides/cloud-mcp/) | Run code in hosted microVM sandboxes with file access, snapshots, preview URLs and egress controls. Requires a kosa8 account. |
+| [ChronoVM](https://github.com/apenugon/chronovm) | Run workloads in Linux microVMs or WebAssembly sandboxes. Fork environments, merge parallel changes and resize running VMs through hosted MCP. |
 
 ## 🤖 Coding Agents
 
@@ -482,6 +483,18 @@ Self-healing GitHub Actions runners with an official remote MCP server for codin
 | **What it does** | Failure bundles (root cause, failing file, scrubbed logs) for runs self-heal could not fix, run status, log tails, workflow dispatch, one-off commands on fresh ephemeral runners. |
 | **Transports** | 📡 HTTP stream, remote only: `https://latchkey.dev/mcp` with a bearer API key. |
 
+### Zipline
+
+Official remote MCP server for GitHub Actions jobs on Zipline's hosted Linux runners.
+
+| | |
+|---|---|
+| **Docs** | [Zipline MCP docs](https://zipline.fast/docs/mcp) |
+| **Maintainer** | 🏷️ Zipline (Official) |
+| **What it does** | Inspect GitHub Actions runs and logs, retry or cancel jobs, check costs and manage caches. |
+| **Requires** | ⚠️ A Zipline account, sign-in with GitHub. |
+| **Transports** | 📡 HTTP stream, remote only: `https://zipline.fast/mcp` with OAuth. |
+
 ### Codemagic (Mobile CI/CD)
 
 | | |
@@ -508,7 +521,7 @@ Diagnose CI and container build failures.
 | **Repo** | [ghost-in-the-droid/android-agent](https://github.com/ghost-in-the-droid/android-agent) |
 | **Maintainer** | 👥 Community |
 | **Install** | `pip install ghost-in-the-droid` |
-| **What it does** | Give any LLM agent a real Android or iPhone as its body. 62 MCP tools: tap, swipe, screenshot, screen-tree reading, app launch, on-device inference (llama.cpp/MediaPipe/MLX). Docker+KVM emulator pools for Android device farms in CI/CD pipelines. |
+| **What it does** | Give any LLM agent a real Android or iPhone as its body. 66 MCP tools: tap, swipe, screenshot, screen-tree reading, app launch, on-device inference (llama.cpp/MediaPipe/MLX). Docker+KVM emulator pools for Android device farms in CI/CD pipelines. |
 | **Transports** | 📡 stdio |
 
 ### TestMu Embody
@@ -556,6 +569,18 @@ Inspect the evidence behind a web, API or mobile release.
 | **Maintainer** | 🏷️ Specita (Official) |
 | **What it does** | Connect release findings to source changes, CI deliveries, app store status and Sentry data. |
 | **Access** | Read-only remote MCP with OAuth. |
+
+### MiniPerf
+
+Write and run API, browser and load tests from a coding agent before a release.
+
+| | |
+|---|---|
+| **Repo** | [MaxoPerf/miniperf](https://github.com/MaxoPerf/miniperf) |
+| **Docs** | [MiniPerf MCP guide](https://miniperf.io/library/guide-mcp.html) |
+| **Maintainer** | 🏷️ MaxoPerf (Official) |
+| **What it does** | Write, validate, run and debug API, browser and load tests in YAML, and inspect failed requests. The same files run in CI with `miniperf ci`. |
+| **Access** | Local stdio, read-only by default. File changes and local test runs require startup flags and approval. |
 
 ### DevOps Visibility
 
@@ -1003,6 +1028,7 @@ Review credential dependencies before rotation.
 | [AffixIO/affixio-mcp](https://github.com/AffixIO/affixio-mcp) | Local stdio ACTION attestation MCP (`npx -y @affixio/mcp@0.1.0`). Tools: `attest_action`, `verify_action`, `gate_tool_call`. PII stays on the host; not KYC. |
 | [sky-cloak/skycloak-mcp](https://github.com/sky-cloak/skycloak-mcp) | Managed IDaaS / Keycloak MCP for AI agents (OIDC/OAuth realms, users, clients, SSO). Remote endpoint `https://mcp.skycloak.io` with OAuth; [docs](https://skycloak.io/mcp); registry `io.skycloak/skycloak-mcp`. |
 | [bernik-bot/ichi-mcp](https://github.com/bernik-bot/ichi-mcp) | Internet-wide cyber-health index MCP — query the current ICHI threat score/band (NORMAL→CRITICAL), recent critical-vulnerability advisories, and source health. Free, keyless, no auth. Run: `uvx --from git+https://github.com/bernik-bot/ichi-mcp ichi-mcp`. Maintained for ICHI's creator. |
+| [AllowOnly](https://www.allowonly.com) | Limit the actions and fields an agent can access in GitHub, Slack and other connected apps. The hosted MCP gateway filters sensitive data before returning results. [Client manifests](https://github.com/subhahu2/allowonly-plugin). |
 | [Safeguard](https://safeguard.sh/mcp) | Hosted remote MCP server (OAuth) for software supply chain security: look up projects, SBOMs, findings and vulnerabilities with EPSS and KEV; remote endpoint `https://mcp.safeguard.sh/mcp`. |
 | [Agency Check](https://github.com/CyberStrategy1/agency-check) | Hosted remote MCP (OAuth/Google) that gives a second look before an AI agent buys, sends, books, shares, signs up, or connects an app. Remote endpoint `https://agency-check.app/mcp`; site https://agency-check.app. |
 | [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) | Open-source static scanner for OpenClaw/ClawHub skills (prompt injection, credential reads, remote-exec installs, persistence) plus MCP mode (`npx ironheights` / `ironheights mcp`); early-stage, rule-based. |
@@ -1020,6 +1046,8 @@ Review credential dependencies before rotation.
 | [iix-ai/crashield](https://github.com/iix-ai/crashield) | Generate CycloneDX SBOMs and check dependencies against OSV from CI or a local stdio server. |
 | [iix-ai/launchshield-mcp](https://github.com/iix-ai/launchshield-mcp) | Review your own site’s launch readiness, including security configuration and accessibility checks. |
 | [lazarus426666/toolshield-audit](https://github.com/lazarus426666/toolshield-audit) | Review MCP configurations, agent rules, Dockerfiles and GitHub Actions workflows with a hosted server or local CLI. |
+| [remmapai/remmap](https://github.com/remmapai/remmap) | Audit MCP configs, agent skills, instruction files, CI workflows and infrastructure files offline, with SARIF and OCSF output. |
+| [carthagesys/towerguard-mcp](https://github.com/carthagesys/towerguard-mcp) | Review TLS, HTTP headers, cookie flags and SPF/DMARC settings before launching your site. Returns JSON findings and SVG status badges. |
 
 ## 📝 Collaboration
 
@@ -1109,6 +1137,18 @@ Share engineering context between coding agents.
 | **Maintainer** | 🏷️ ClickHouse (Official) |
 | **What it does** | Link decisions and shared notes to indexed code and flag stale references when the underlying code changes. |
 | **Access** | Self-hosted with ClickHouse. |
+
+### Enhanciar
+
+Ask one question across Slack, Jira, Linear, GitHub, Notion and Google Drive from your agent.
+
+| | |
+|---|---|
+| **Repo** | [enhanciar/enhanciar-mcp](https://github.com/enhanciar/enhanciar-mcp) |
+| **Docs** | [MCP setup](https://enhanciar.in/mcp) |
+| **Maintainer** | 🏷️ Enhanciar (Official) |
+| **What it does** | Answers from a team's connected tools with a link to each source, and can draft a Jira or Linear ticket that waits for a person to approve it. |
+| **Requires** | An Enhanciar account and API key. |
 
 ### /call-me
 
