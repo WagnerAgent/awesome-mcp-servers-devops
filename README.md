@@ -556,6 +556,18 @@ Inspect the evidence behind a web, API or mobile release.
 | **What it does** | Connect release findings to source changes, CI deliveries, app store status and Sentry data. |
 | **Access** | Read-only remote MCP with OAuth. |
 
+### MiniPerf
+
+Write and run API, browser and load tests from a coding agent before a release.
+
+| | |
+|---|---|
+| **Repo** | [MaxoPerf/miniperf](https://github.com/MaxoPerf/miniperf) |
+| **Docs** | [MiniPerf MCP guide](https://miniperf.io/library/guide-mcp.html) |
+| **Maintainer** | 🏷️ MaxoPerf (Official) |
+| **What it does** | Write, validate, run and debug API, browser and load tests in YAML, and inspect failed requests. The same files run in CI with `miniperf ci`. |
+| **Access** | Local stdio server (`npx -y @maxoperf/miniperf mcp`). Starts read-only; writes and local runs need startup flags and approval. |
+
 ### DevOps Visibility
 
 | Repo | Notes |
