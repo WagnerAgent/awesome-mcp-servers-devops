@@ -372,6 +372,7 @@ Tools for executing commands or interacting with local environments safely.
 | [ckanthony/openapi-mcp](https://github.com/ckanthony/openapi-mcp) | Access APIs from OpenAPI specs. |
 | [Nova Code Interpreter (CIVAI)](https://github.com/civai-technologies/code-interpreter-agent-mcp-by-nova-civai) | Hosted remote MCP (Streamable HTTP) sandbox for code execution; Nova account required. |
 | [kosa8 Cloud MCP](https://docs.kosa8.com/guides/cloud-mcp/) | Run code in hosted microVM sandboxes with file access, snapshots, preview URLs and egress controls. Requires a kosa8 account. |
+| [ChronoVM](https://github.com/apenugon/chronovm) | Bare-metal Linux 6.12 KVM microVM & Tier-0 Wasm sandbox MCP (`https://chronovm.com/mcp`) with millisecond Merkle CoW state forking, 50 ms 3-way swarm merges, live zero-reboot CPU/RAM scaling, and `$0/hr` idle freeze. |
 
 ## 🤖 Coding Agents
 
