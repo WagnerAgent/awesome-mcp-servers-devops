@@ -482,6 +482,18 @@ Self-healing GitHub Actions runners with an official remote MCP server for codin
 | **What it does** | Failure bundles (root cause, failing file, scrubbed logs) for runs self-heal could not fix, run status, log tails, workflow dispatch, one-off commands on fresh ephemeral runners. |
 | **Transports** | 📡 HTTP stream, remote only: `https://latchkey.dev/mcp` with a bearer API key. |
 
+### Zipline
+
+Official remote MCP server for GitHub Actions jobs on Zipline's hosted Linux runners.
+
+| | |
+|---|---|
+| **Docs** | [Zipline MCP docs](https://zipline.fast/docs/mcp) |
+| **Maintainer** | 🏷️ Zipline (Official) |
+| **What it does** | Inspect GitHub Actions runs and logs, retry or cancel jobs, check costs and manage caches. |
+| **Requires** | ⚠️ A Zipline account, sign-in with GitHub. |
+| **Transports** | 📡 HTTP stream, remote only: `https://zipline.fast/mcp` with OAuth. |
+
 ### Codemagic (Mobile CI/CD)
 
 | | |
@@ -508,7 +520,7 @@ Diagnose CI and container build failures.
 | **Repo** | [ghost-in-the-droid/android-agent](https://github.com/ghost-in-the-droid/android-agent) |
 | **Maintainer** | 👥 Community |
 | **Install** | `pip install ghost-in-the-droid` |
-| **What it does** | Give any LLM agent a real Android or iPhone as its body. 62 MCP tools: tap, swipe, screenshot, screen-tree reading, app launch, on-device inference (llama.cpp/MediaPipe/MLX). Docker+KVM emulator pools for Android device farms in CI/CD pipelines. |
+| **What it does** | Give any LLM agent a real Android or iPhone as its body. 66 MCP tools: tap, swipe, screenshot, screen-tree reading, app launch, on-device inference (llama.cpp/MediaPipe/MLX). Docker+KVM emulator pools for Android device farms in CI/CD pipelines. |
 | **Transports** | 📡 stdio |
 
 ### TestMu Embody
@@ -556,6 +568,18 @@ Inspect the evidence behind a web, API or mobile release.
 | **Maintainer** | 🏷️ Specita (Official) |
 | **What it does** | Connect release findings to source changes, CI deliveries, app store status and Sentry data. |
 | **Access** | Read-only remote MCP with OAuth. |
+
+### MiniPerf
+
+Write and run API, browser and load tests from a coding agent before a release.
+
+| | |
+|---|---|
+| **Repo** | [MaxoPerf/miniperf](https://github.com/MaxoPerf/miniperf) |
+| **Docs** | [MiniPerf MCP guide](https://miniperf.io/library/guide-mcp.html) |
+| **Maintainer** | 🏷️ MaxoPerf (Official) |
+| **What it does** | Write, validate, run and debug API, browser and load tests in YAML, and inspect failed requests. The same files run in CI with `miniperf ci`. |
+| **Access** | Local stdio, read-only by default. File changes and local test runs require startup flags and approval. |
 
 ### DevOps Visibility
 
@@ -1109,6 +1133,18 @@ Share engineering context between coding agents.
 | **Maintainer** | 🏷️ ClickHouse (Official) |
 | **What it does** | Link decisions and shared notes to indexed code and flag stale references when the underlying code changes. |
 | **Access** | Self-hosted with ClickHouse. |
+
+### Enhanciar
+
+Ask one question across Slack, Jira, Linear, GitHub, Notion and Google Drive from your agent.
+
+| | |
+|---|---|
+| **Repo** | [enhanciar/enhanciar-mcp](https://github.com/enhanciar/enhanciar-mcp) |
+| **Docs** | [MCP setup](https://enhanciar.in/mcp) |
+| **Maintainer** | 🏷️ Enhanciar (Official) |
+| **What it does** | Answers from a team's connected tools with a link to each source, and can draft a Jira or Linear ticket that waits for a person to approve it. |
+| **Requires** | An Enhanciar account and API key. |
 
 ### /call-me
 
