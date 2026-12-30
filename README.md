@@ -338,6 +338,7 @@ Tools for executing commands or interacting with local environments safely.
 | [shareefsakk2/shellleap](https://github.com/shareefsakk2/shellleap) | Use saved SSH and SFTP connections from a local MCP server with per-agent permissions and optional approvals. |
 | [cqkking/gemini-wsl-mcp](https://github.com/cqkking/gemini-wsl-mcp) | Connect MCP clients to your WSL2, Linux and OpenWrt systems through Tailscale SSH with configurable command allowlists. |
 | [Undertone0809/Cublet](https://github.com/Undertone0809/Cublet) | Inspect macOS disk usage and reclaim rebuildable Xcode, Docker and Homebrew caches with confirmation. [MCP setup](https://cublet.cc/mcp-disk-cleaner/). |
+| [CMDOP](https://docs.cmdop.ai) | Run builds and manage files on your own machines through hosted MCP. Each call is logged, and [tool access](https://docs.cmdop.ai/reference/tools.md) requires both an agent grant and permission from the machine. |
 
 ## 🌐 Browser Automation
 
