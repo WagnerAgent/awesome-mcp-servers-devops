@@ -1019,6 +1019,7 @@ Review credential dependencies before rotation.
 | [iix-ai/crashield](https://github.com/iix-ai/crashield) | Generate CycloneDX SBOMs and check dependencies against OSV from CI or a local stdio server. |
 | [iix-ai/launchshield-mcp](https://github.com/iix-ai/launchshield-mcp) | Review your own site’s launch readiness, including security configuration and accessibility checks. |
 | [lazarus426666/toolshield-audit](https://github.com/lazarus426666/toolshield-audit) | Review MCP configurations, agent rules, Dockerfiles and GitHub Actions workflows with a hosted server or local CLI. |
+| [carthagesys/towerguard-mcp](https://github.com/carthagesys/towerguard-mcp) | Passive HTTP, TLS, security header, cookie-flag, and SPF/DMARC launch audits returning compact JSON (top 5 findings) and SVG grade badges (`npx -y github:carthagesys/towerguard-mcp`, MIT). |
 
 ## 📝 Collaboration
 
