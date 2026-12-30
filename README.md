@@ -1109,6 +1109,18 @@ Share engineering context between coding agents.
 | **What it does** | Link decisions and shared notes to indexed code and flag stale references when the underlying code changes. |
 | **Access** | Self-hosted with ClickHouse. |
 
+### Enhanciar
+
+Ask one question across Slack, Jira, Linear, GitHub, Notion and Google Drive from your agent.
+
+| | |
+|---|---|
+| **Repo** | [enhanciar/enhanciar-mcp](https://github.com/enhanciar/enhanciar-mcp) |
+| **Docs** | [MCP setup](https://enhanciar.in/mcp) |
+| **Maintainer** | 🏷️ Enhanciar (Official) |
+| **What it does** | Answers from a team's connected tools with a link to each source, and can draft a Jira or Linear ticket that waits for a person to approve it. |
+| **Requires** | Paid Enhanciar plan and an API key. |
+
 ### /call-me
 
 Rings the engineer's own iPhone when an infra, CI or incident agent needs a decision, and returns the spoken answer as text.
