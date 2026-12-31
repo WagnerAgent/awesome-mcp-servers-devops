@@ -872,6 +872,18 @@ Investigate failures in production AI agents.
 | **What it does** | Review conversations, tool calls, alerts and evaluations, and test new evaluators against recent logs. |
 | **Access** | Hosted MCP with OAuth. |
 
+### Reduce AI Costs
+
+Check which models, endpoints and SDK features a service uses before a provider rollout.
+
+| | |
+|---|---|
+| **Repo** | [cheaper-inference/reduce-ai-costs](https://github.com/cheaper-inference/reduce-ai-costs) |
+| **Docs** | [Local MCP setup](https://github.com/cheaper-inference/reduce-ai-costs/blob/main/docs/distribution.md#local-mcp-server) |
+| **Maintainer** | 🏷️ Cheaper Inference (Official) |
+| **What it does** | `analyze_ai_costs` inventories a configured project with `--scan-only` or compares recorded usage against Cheaper Inference rates with `--usage` and a local `--catalog`. |
+| **Access** | Read-only stdio, no API key. Pricing fetches a public catalog if no local copy is supplied. |
+
 ### incident-postmortem-mcp
 
 Prepare incident reports without uploading production logs.
