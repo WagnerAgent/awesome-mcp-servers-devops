@@ -1049,6 +1049,8 @@ Review credential dependencies before rotation.
 | [remmapai/remmap](https://github.com/remmapai/remmap) | Audit MCP configs, agent skills, instruction files, CI workflows and infrastructure files offline, with SARIF and OCSF output. |
 | [carthagesys/towerguard-mcp](https://github.com/carthagesys/towerguard-mcp) | Review TLS, HTTP headers, cookie flags and SPF/DMARC settings before launching your site. Returns JSON findings and SVG status badges. |
 
+| [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) | Prepaid spend-only agent commerce MCP with strict zero crypto-withdrawal architecture: keyless hosted docs (`https://imbawallet.com/mcp/docs`, `com.imbawallet/agent-docs`) and Ed25519-signed prepaid spend (`https://imbawallet.com/mcp/spend`, `com.imbawallet/agent`) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards. MIT-licensed; [OpenAPI 3.0.3](https://imbawallet.com/openapi/agent.json). |
+
 ## 📝 Collaboration
 
 ### Atlassian (Jira + Confluence)
