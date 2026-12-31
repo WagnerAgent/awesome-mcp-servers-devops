@@ -1048,6 +1048,7 @@ Review credential dependencies before rotation.
 | [lazarus426666/toolshield-audit](https://github.com/lazarus426666/toolshield-audit) | Review MCP configurations, agent rules, Dockerfiles and GitHub Actions workflows with a hosted server or local CLI. |
 | [remmapai/remmap](https://github.com/remmapai/remmap) | Audit MCP configs, agent skills, instruction files, CI workflows and infrastructure files offline, with SARIF and OCSF output. |
 | [carthagesys/towerguard-mcp](https://github.com/carthagesys/towerguard-mcp) | Review TLS, HTTP headers, cookie flags and SPF/DMARC settings before launching your site. Returns JSON findings and SVG status badges. |
+| [coderockers/netapi-mcp](https://github.com/coderockers/netapi-mcp) | Check whether a server address or domain is on hourly lists of attacking IPs, phishing and malware domains, find newly registered domains that contain your brand, and look up nameservers and expiry dates of registered domains. Hosted endpoint without a key: `https://mcp.netapi.com/mcp/public`. |
 
 ## 📝 Collaboration
 
