@@ -1049,6 +1049,18 @@ Review credential dependencies before rotation.
 | [remmapai/remmap](https://github.com/remmapai/remmap) | Audit MCP configs, agent skills, instruction files, CI workflows and infrastructure files offline, with SARIF and OCSF output. |
 | [carthagesys/towerguard-mcp](https://github.com/carthagesys/towerguard-mcp) | Review TLS, HTTP headers, cookie flags and SPF/DMARC settings before launching your site. Returns JSON findings and SVG status badges. |
 
+### NerdKit MCP
+
+Scrub credentials from Chrome HAR 1.2 captures, inspect PostgreSQL EXPLAIN hotspots, and size local LLM GPU VRAM offline.
+
+| | |
+|---|---|
+| **Repo** | [JangYS0/nerdkit-mcp](https://github.com/JangYS0/nerdkit-mcp) |
+| **Docs** | [NerdKit MCP Inspector](https://global-utils.com/en/mcp-inspector) |
+| **Maintainer** | 🏷️ NerdKit (Official) |
+| **What it does** | Redacts auth headers, cookies, OAuth query tokens, and JSON body secrets from HAR files locally, analyzes `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` bottlenecks, and validates `mcp.json` and strict LLM tool schemas with zero network calls. |
+| **Requires** | Node.js 18+ (`npx nerdkit-mcp`). No API key required. |
+
 ## 📝 Collaboration
 
 ### Atlassian (Jira + Confluence)
