@@ -1049,6 +1049,18 @@ Review credential dependencies before rotation.
 | [remmapai/remmap](https://github.com/remmapai/remmap) | Audit MCP configs, agent skills, instruction files, CI workflows and infrastructure files offline, with SARIF and OCSF output. |
 | [carthagesys/towerguard-mcp](https://github.com/carthagesys/towerguard-mcp) | Review TLS, HTTP headers, cookie flags and SPF/DMARC settings before launching your site. Returns JSON findings and SVG status badges. |
 
+### LiveAPISec
+
+MCP server for the LiveAPISec Developer API.
+
+| | |
+|---|---|
+| **Repo** | [LiveApiSec/liveapisec-mcp](https://github.com/LiveApiSec/liveapisec-mcp) |
+| **Docs** | [LiveAPISec MCP docs](https://liveapisec.com/docs#mcp) |
+| **Maintainer** | 🏷️ LiveAPISec (Official) |
+| **What it does** | 🔍 API security scanning: projects, scans, findings, CI verdict, compliance mapping and certificates for AI agents. |
+| **Access** | 💻 `uvx --from liveapisec-mcp liveapisec-mcp` (stdio) or 🌐 `https://api.liveapisec.com/mcp` (Streamable HTTP, Bearer API key). |
+
 ## 📝 Collaboration
 
 ### Atlassian (Jira + Confluence)
