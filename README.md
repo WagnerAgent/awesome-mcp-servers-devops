@@ -1048,6 +1048,7 @@ Review credential dependencies before rotation.
 | [lazarus426666/toolshield-audit](https://github.com/lazarus426666/toolshield-audit) | Review MCP configurations, agent rules, Dockerfiles and GitHub Actions workflows with a hosted server or local CLI. |
 | [remmapai/remmap](https://github.com/remmapai/remmap) | Audit MCP configs, agent skills, instruction files, CI workflows and infrastructure files offline, with SARIF and OCSF output. |
 | [carthagesys/towerguard-mcp](https://github.com/carthagesys/towerguard-mcp) | Review TLS, HTTP headers, cookie flags and SPF/DMARC settings before launching your site. Returns JSON findings and SVG status badges. |
+| [treecreeper-dev/check](https://github.com/treecreeper-dev/check) | Look up the recorded change history of public agent skills and MCP servers. Hosted read-only endpoint `https://api.treecreeper.dev/mcp`, no sign-in. |
 
 ## 📝 Collaboration
 
