@@ -428,6 +428,7 @@ Tools for executing commands or interacting with local environments safely.
 | [Agent Coach (Upskill)](https://upskill.coach/docs/mcp) | Search a catalog of agent skills and MCP servers and inspect each entry’s source and license. |
 | [Zaru](https://myzaru.com/guides/one-endpoint-for-every-tool) | Connect GitHub and Carbon Forge through one hosted gateway with per-client tool profiles and approvals for writes. |
 | [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) | Compare model prices and quote inference requests before sending workloads through the hosted MartLLM gateway. |
+| [BF16.ai](https://github.com/BF16-AI/bf16-mcp-server) | Official MIT stdio MCP server (`npx -y bf16-mcp-server@0.2.6`, Official MCP Registry `io.github.BF16-AI/bf16-mcp-server`) with 3 keyless read-only catalog, pricing/cost estimation, and client-setup tools plus `bf16_complete` for ZDR completions with `BF16_API_KEY`. Prepaid pay-as-you-go; [docs](https://bf16.ai/docs). |
 
 
 ## 🚀 CI/CD
