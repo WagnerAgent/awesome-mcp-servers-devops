@@ -716,6 +716,7 @@ Manage compute across independent hosting providers.
 | [staccDOTsol/holosol-iaas](https://github.com/staccDOTsol/holosol-iaas) | Holosol SuperRPC provides metered JSON-RPC infrastructure for Solana and EVM networks through hosted MCP. |
 | [BlenderAPI](https://blenderapi.com/mcp) | Run Blender rendering jobs on cloud GPUs from CI, with cost estimates and output downloads. Requires an API key for rendering. |
 | [motsell/vps-catalog-mcp](https://github.com/motsell/vps-catalog-mcp) | Filter MOTSELL VPS plans by CPU, memory, storage and rental term. Read-only local stdio server. |
+| [filefeed/filefeed-mcp](https://github.com/filefeed/filefeed-mcp) | FileFeed (official). Create and manage hosted SFTP logins, IP allow lists, share links and file forwarding to S3 or another SFTP server. Remote MCP with OAuth: `https://api.sftpsync.io/mcp`. |
 
 ## 📊 Observability
 
