@@ -428,6 +428,7 @@ Tools for executing commands or interacting with local environments safely.
 | [Agent Coach (Upskill)](https://upskill.coach/docs/mcp) | Search a catalog of agent skills and MCP servers and inspect each entry’s source and license. |
 | [Zaru](https://myzaru.com/guides/one-endpoint-for-every-tool) | Connect GitHub and Carbon Forge through one hosted gateway with per-client tool profiles and approvals for writes. |
 | [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) | Compare model prices and quote inference requests before sending workloads through the hosted MartLLM gateway. |
+| [Socketlist](https://socketlist.com/mcp-server/) | Hosted MCP server that searches MCP servers scored 0-100 for security, maintenance and adoption; returns score breakdowns, setup snippets and allowlist entries. |
 
 
 ## 🚀 CI/CD
