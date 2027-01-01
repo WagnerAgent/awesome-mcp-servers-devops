@@ -1048,6 +1048,8 @@ Review credential dependencies before rotation.
 | [lazarus426666/toolshield-audit](https://github.com/lazarus426666/toolshield-audit) | Review MCP configurations, agent rules, Dockerfiles and GitHub Actions workflows with a hosted server or local CLI. |
 | [remmapai/remmap](https://github.com/remmapai/remmap) | Audit MCP configs, agent skills, instruction files, CI workflows and infrastructure files offline, with SARIF and OCSF output. |
 | [carthagesys/towerguard-mcp](https://github.com/carthagesys/towerguard-mcp) | Review TLS, HTTP headers, cookie flags and SPF/DMARC settings before launching your site. Returns JSON findings and SVG status badges. |
+- [agent-config-guard](https://github.com/vovanmix-oss/agent-config-guard) - Static security linter and GitHub Action for `.mcp.json`, `AGENTS.md`, and IDE agent configuration files.
+- [mcp-schema-budget](https://github.com/vovanmix-oss/mcp-schema-budget) - CI token-budget and cross-host JSON Schema dialect linter for MCP tool catalogs.
 
 ## 📝 Collaboration
 
