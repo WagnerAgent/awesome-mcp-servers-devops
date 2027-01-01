@@ -410,6 +410,7 @@ Tools for executing commands or interacting with local environments safely.
 | [julien040/anyquery](https://github.com/julien040/anyquery) | SQL over 40+ apps. |
 | [metatool-ai/metatool-app](https://github.com/metatool-ai/metatool-app) | MetaMCP with GUI. |
 | [mindsdb/mindsdb](https://github.com/mindsdb/mindsdb) | Data unification + MCP. |
+| [KOLAYDER69/veselo-ai](https://github.com/KOLAYDER69/veselo-ai) | Remote OAuth 2.1 Streamable HTTP MCP server (`https://veselo.ai/mcp`) & MIT SDKs for 304 live multimodal models across 40 providers. |
 | [glenngillen/mcpmcp-server](https://github.com/glenngillen/mcpmcp-server) | MCP server registry. |
 | [wegotdocs/open-mcp](https://github.com/wegotdocs/open-mcp) | Turn web APIs into MCP. |
 | [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream/tree/master/packages/mcp-server) | 2,500+ API integrations. |
