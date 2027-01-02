@@ -602,6 +602,7 @@ Write and run API, browser and load tests from a coding agent before a release.
 | [emirmrkaljevic/behave](https://github.com/emirmrkaljevic/behave) | Records how a CLI behaves (stdout, stderr, exit code per flag and input) as YAML golden tests and replays them in CI or against a rewrite, with JUnit output. `behave mcp` exposes probing, adding cases and diffing over stdio. |
 | [francis-lhj1994/levelpdf-mcp](https://github.com/francis-lhj1994/levelpdf-mcp) | Validate generated invoice XML and PDF artifacts in CI with LevelPDF and its [companion GitHub Action](https://github.com/francis-lhj1994/einvoice-validator-action). |
 | [Liebreich-Software/liebreich-mcp-compliance](https://github.com/Liebreich-Software/liebreich-mcp-compliance) | Validate XRechnung documents through MCP and run offline preflight checks on generated invoices in CI. |
+| [tlonaiagent-maker/geo-seo-audit](https://github.com/tlonaiagent-maker/geo-seo-audit) | MIT plain-HTTP Node.js CLI and stdio MCP server that audits AI-crawler robots.txt rules, llms.txt, JSON-LD, and XML sitemaps with CI exit-code-3 gates (`--fail-under`, `--fail-on-ai-block`). |
 
 ### Build Tools
 
