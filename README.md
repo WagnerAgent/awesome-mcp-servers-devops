@@ -701,6 +701,7 @@ Manage compute across independent hosting providers.
 | Repo | Notes |
 |------|-------|
 | [cloudgpu-app/cloudgpu-mcp](https://github.com/cloudgpu-app/cloudgpu-mcp) | Compare GPU rental quotes, run jobs, retrieve results and release instances. [Remote MCP with OAuth](https://cloudgpu.app/docs/mcp) or local stdio. |
+| [VoltageGPU/VOLTAGEGPU-CLI](https://github.com/VoltageGPU/VOLTAGEGPU-CLI) | Launch GPU VMs with a time limit and hourly price cap via local MCP. Requires a VoltageGPU API key. |
 | [bright8192/esxi-mcp-server](https://github.com/bright8192/esxi-mcp-server) | VMware ESXi/vCenter management. |
 | [thunderboltsid/mcp-nutanix](https://github.com/thunderboltsid/mcp-nutanix) | Nutanix Prism Central integration. |
 | [Shipvela](https://github.com/stefanautomateed/shipvela-codex) | Hosted OAuth MCP for creating website projects, deploying supported GitHub repositories, and inspecting deployment status and build logs. Remote endpoint: `https://shipvela.com/mcp`. |
