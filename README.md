@@ -1048,6 +1048,7 @@ Review credential dependencies before rotation.
 | [lazarus426666/toolshield-audit](https://github.com/lazarus426666/toolshield-audit) | Review MCP configurations, agent rules, Dockerfiles and GitHub Actions workflows with a hosted server or local CLI. |
 | [remmapai/remmap](https://github.com/remmapai/remmap) | Audit MCP configs, agent skills, instruction files, CI workflows and infrastructure files offline, with SARIF and OCSF output. |
 | [carthagesys/towerguard-mcp](https://github.com/carthagesys/towerguard-mcp) | Review TLS, HTTP headers, cookie flags and SPF/DMARC settings before launching your site. Returns JSON findings and SVG status badges. |
+| [WooodHead/windseed-site-audit-mcp](https://github.com/WooodHead/windseed-site-audit-mcp) | Hosted remote MCP server (Streamable HTTP, no API key) for live MX/SPF/DMARC/MTA-STS DNS checks, technical SEO audits, Shopify CRO checks, and SaaS niche benchmarks; endpoint `https://mcp.windtask.com/mcp`. |
 
 ## 📝 Collaboration
 
